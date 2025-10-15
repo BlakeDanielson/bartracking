@@ -25,6 +25,16 @@ const getPriorityColor = (priority: string) => {
 }
 
 
+// AI Priority colors (slightly different shades)
+const getAIPriorityColor = (priority: string) => {
+  switch (priority.toLowerCase()) {
+    case 'high': return 'bg-red-600'
+    case 'medium': return 'bg-yellow-600'
+    case 'low': return 'bg-green-600'
+    default: return 'bg-gray-600'
+  }
+}
+
 // OpenAI Priority colors (purple shades)
 const getOpenAIPriorityColor = (priority: string) => {
   switch (priority.toLowerCase()) {
@@ -38,7 +48,7 @@ const getOpenAIPriorityColor = (priority: string) => {
 function App() {
   const [selectedPriority, setSelectedPriority] = useState<string>('all')
   const [selectedBar, setSelectedBar] = useState<any>(null)
-  const [showOpenAIAnalysis, setShowOpenAIAnalysis] = useState<boolean>(false)
+  const [showAIAnalysis, setShowAIAnalysis] = useState<boolean>(false)
 
   const filteredBars = selectedPriority === 'all' 
     ? barsData.bars 
@@ -74,20 +84,23 @@ function App() {
           <div className="flex items-center gap-2">
             <input
               type="checkbox"
-              id="showOpenAI"
-              checked={showOpenAIAnalysis}
-              onChange={(e) => setShowOpenAIAnalysis(e.target.checked)}
+              id="showAI"
+              checked={showAIAnalysis}
+              onChange={(e) => setShowAIAnalysis(e.target.checked)}
               className="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded"
             />
-            <label htmlFor="showOpenAI" className="text-sm font-medium text-gray-700">
-              Show OpenAI Analysis
+            <label htmlFor="showAI" className="text-sm font-medium text-gray-700">
+              Show AI Analysis
             </label>
           </div>
           
           <div className="text-sm text-gray-600">
             Showing {filteredBars.length} of {barsData.bars.length} bars
-            {showOpenAIAnalysis && (
+            {showAIAnalysis && (
               <div className="flex gap-4 mt-1">
+                <span className="text-blue-600">
+                  🤖 {barsData.bars.filter(bar => (bar as any).ai_priority).length} Gemini
+                </span>
                 <span className="text-purple-600">
                   🧠 {barsData.bars.filter(bar => bar.openai_priority).length} OpenAI
                 </span>
@@ -128,15 +141,22 @@ function App() {
                       <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(bar.priority)}`}>
                         {bar.priority.toUpperCase()}
                       </span>
-                      {showOpenAIAnalysis && bar.openai_priority && (
+                      {showAIAnalysis && (bar as any).ai_priority && (
+                        <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((bar as any).ai_priority)}`}>
+                          G: {(bar as any).ai_priority.toUpperCase()}
+                        </span>
+                      )}
+                      {showAIAnalysis && bar.openai_priority && (
                         <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(bar.openai_priority)}`}>
                           O: {bar.openai_priority.toUpperCase()}
                         </span>
                       )}
                     </div>
-                    {showOpenAIAnalysis && bar.openai_confidence && (
+                    {showAIAnalysis && ((bar as any).ai_confidence || bar.openai_confidence) && (
                       <div className="text-xs text-gray-500 mt-1">
-                        <span>OpenAI: {bar.openai_confidence}%</span>
+                        {(bar as any).ai_confidence && <span>Gemini: {(bar as any).ai_confidence}%</span>}
+                        {(bar as any).ai_confidence && bar.openai_confidence && <span> • </span>}
+                        {bar.openai_confidence && <span>OpenAI: {bar.openai_confidence}%</span>}
                       </div>
                     )}
                   </div>
@@ -172,7 +192,12 @@ function App() {
                     <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(selectedBar.priority)}`}>
                       {selectedBar.priority.toUpperCase()}
                     </span>
-                    {showOpenAIAnalysis && selectedBar.openai_priority && (
+                    {showAIAnalysis && (selectedBar as any).ai_priority && (
+                      <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((selectedBar as any).ai_priority)}`}>
+                        G: {(selectedBar as any).ai_priority.toUpperCase()}
+                      </span>
+                    )}
+                    {showAIAnalysis && selectedBar.openai_priority && (
                       <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
                         O: {selectedBar.openai_priority.toUpperCase()}
                       </span>
@@ -180,66 +205,135 @@ function App() {
                   </div>
                 </div>
                 
-                {showOpenAIAnalysis && selectedBar.openai_priority && (
+                {showAIAnalysis && ((selectedBar as any).ai_priority || selectedBar.openai_priority) && (
                   <div className="space-y-3">
-                    {/* OpenAI Analysis */}
-                    <div className="bg-purple-50 p-3 rounded-lg border border-purple-200">
-                      <h4 className="text-sm font-semibold text-purple-800 mb-2">🧠 OpenAI Analysis</h4>
-                      <div className="space-y-2">
-                        <div>
-                          <label className="text-xs font-medium text-purple-700">Priority:</label>
-                          <span className={`ml-2 px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
-                            {selectedBar.openai_priority.toUpperCase()}
-                          </span>
-                          {selectedBar.openai_confidence && (
-                            <span className="ml-2 text-xs text-purple-600">
-                              ({selectedBar.openai_confidence}% confidence)
+                    {/* Gemini Analysis */}
+                    {(selectedBar as any).ai_priority && (
+                      <div className="bg-blue-50 p-3 rounded-lg border border-blue-200">
+                        <h4 className="text-sm font-semibold text-blue-800 mb-2">🤖 Gemini Analysis</h4>
+                        <div className="space-y-2">
+                          <div>
+                            <label className="text-xs font-medium text-blue-700">Priority:</label>
+                            <span className={`ml-2 px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((selectedBar as any).ai_priority)}`}>
+                              {(selectedBar as any).ai_priority.toUpperCase()}
                             </span>
+                            {(selectedBar as any).ai_confidence && (
+                              <span className="ml-2 text-xs text-blue-600">
+                                ({(selectedBar as any).ai_confidence}% confidence)
+                              </span>
+                            )}
+                          </div>
+                          
+                          {(selectedBar as any).ai_reasoning && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Reasoning:</label>
+                              <p className="text-xs text-blue-600 mt-1">{(selectedBar as any).ai_reasoning}</p>
+                            </div>
                           )}
-                          {selectedBar.openai_opportunity_score && (
-                            <span className="ml-2 text-xs text-purple-600">
-                              • Opportunity: {selectedBar.openai_opportunity_score}%
-                            </span>
+                          
+                          {(selectedBar as any).ai_key_factors && (selectedBar as any).ai_key_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Key Factors:</label>
+                              <ul className="text-xs text-blue-600 mt-1 list-disc list-inside">
+                                {(selectedBar as any).ai_key_factors.map((factor: string, index: number) => (
+                                  <li key={index}>{factor}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          
+                          {(selectedBar as any).ai_sales_notes && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Sales Notes:</label>
+                              <p className="text-xs text-blue-600 mt-1">{(selectedBar as any).ai_sales_notes}</p>
+                            </div>
                           )}
                         </div>
-                        
-                        {selectedBar.openai_reasoning && (
-                          <div>
-                            <label className="text-xs font-medium text-purple-700">Reasoning:</label>
-                            <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_reasoning}</p>
-                          </div>
-                        )}
-                        
-                        {selectedBar.openai_key_factors && selectedBar.openai_key_factors.length > 0 && (
-                          <div>
-                            <label className="text-xs font-medium text-purple-700">Key Factors:</label>
-                            <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
-                              {selectedBar.openai_key_factors.map((factor: string, index: number) => (
-                                <li key={index}>{factor}</li>
-                              ))}
-                            </ul>
-                          </div>
-                        )}
-                        
-                        {selectedBar.openai_sales_notes && (
-                          <div>
-                            <label className="text-xs font-medium text-purple-700">Sales Strategy:</label>
-                            <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_sales_notes}</p>
-                          </div>
-                        )}
-
-                        {selectedBar.openai_risk_factors && selectedBar.openai_risk_factors.length > 0 && (
-                          <div>
-                            <label className="text-xs font-medium text-purple-700">Risk Factors:</label>
-                            <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
-                              {selectedBar.openai_risk_factors.map((risk: string, index: number) => (
-                                <li key={index}>{risk}</li>
-                              ))}
-                            </ul>
-                          </div>
-                        )}
                       </div>
-                    </div>
+                    )}
+
+                    {/* OpenAI Analysis */}
+                    {selectedBar.openai_priority && (
+                      <div className="bg-purple-50 p-3 rounded-lg border border-purple-200">
+                        <h4 className="text-sm font-semibold text-purple-800 mb-2">🧠 OpenAI Analysis</h4>
+                        <div className="space-y-2">
+                          <div>
+                            <label className="text-xs font-medium text-purple-700">Priority:</label>
+                            <span className={`ml-2 px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
+                              {selectedBar.openai_priority.toUpperCase()}
+                            </span>
+                            {selectedBar.openai_confidence && (
+                              <span className="ml-2 text-xs text-purple-600">
+                                ({selectedBar.openai_confidence}% confidence)
+                              </span>
+                            )}
+                            {selectedBar.openai_opportunity_score && (
+                              <span className="ml-2 text-xs text-purple-600">
+                                • Opportunity: {selectedBar.openai_opportunity_score}%
+                              </span>
+                            )}
+                          </div>
+                          
+                          {selectedBar.openai_reasoning && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Reasoning:</label>
+                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_reasoning}</p>
+                            </div>
+                          )}
+                          
+                          {selectedBar.openai_key_factors && selectedBar.openai_key_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Key Factors:</label>
+                              <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
+                                {selectedBar.openai_key_factors.map((factor: string, index: number) => (
+                                  <li key={index}>{factor}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          
+                          {selectedBar.openai_sales_notes && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Sales Strategy:</label>
+                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_sales_notes}</p>
+                            </div>
+                          )}
+
+                          {selectedBar.openai_risk_factors && selectedBar.openai_risk_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Risk Factors:</label>
+                              <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
+                                {selectedBar.openai_risk_factors.map((risk: string, index: number) => (
+                                  <li key={index}>{risk}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* AI Comparison Summary */}
+                    {(selectedBar as any).ai_priority && selectedBar.openai_priority && (
+                      <div className="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                        <h4 className="text-sm font-semibold text-gray-800 mb-2">⚖️ AI Comparison</h4>
+                        <div className="text-xs text-gray-600">
+                          <p>
+                            <strong>Gemini:</strong> {(selectedBar as any).ai_priority.toUpperCase()} 
+                            {(selectedBar as any).ai_confidence && ` (${(selectedBar as any).ai_confidence}%)`}
+                          </p>
+                          <p>
+                            <strong>OpenAI:</strong> {selectedBar.openai_priority.toUpperCase()} 
+                            {selectedBar.openai_confidence && ` (${selectedBar.openai_confidence}%)`}
+                          </p>
+                          {(selectedBar as any).ai_priority === selectedBar.openai_priority ? (
+                            <p className="text-green-600 font-medium">✅ Both AIs agree on priority</p>
+                          ) : (
+                            <p className="text-orange-600 font-medium">⚠️ AIs have different recommendations</p>
+                          )}
+                        </div>
+                      </div>
+                    )}
                   </div>
                 )}
                 
