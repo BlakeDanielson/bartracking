@@ -23,6 +23,8 @@
 
 ## Completed Tasks
 - Project initialization and documentation setup
+- MVP development with interactive map and priority filtering
+- GitHub repository setup and deployment
 
 ## Future Scalability Considerations
 - Integration with Google Places API for automatic bar discovery

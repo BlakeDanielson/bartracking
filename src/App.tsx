@@ -96,9 +96,14 @@ function App() {
           <div className="text-sm text-gray-600">
             Showing {filteredBars.length} of {barsData.bars.length} bars
             {showAIAnalysis && (
-              <span className="ml-2 text-blue-600">
-                • {barsData.bars.filter(bar => bar.ai_priority).length} with AI analysis
-              </span>
+              <div className="flex gap-4 mt-1">
+                <span className="text-blue-600">
+                  🤖 {barsData.bars.filter(bar => bar.ai_priority).length} Gemini
+                </span>
+                <span className="text-purple-600">
+                  🧠 {barsData.bars.filter(bar => bar.openai_priority).length} OpenAI
+                </span>
+              </div>
             )}
           </div>
         </div>

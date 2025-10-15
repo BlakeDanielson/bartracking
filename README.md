@@ -60,8 +60,25 @@ Currently, bars are added by editing the `src/data/bars.json` file. Future versi
 - **Styling:** Tailwind CSS
 - **Data:** JSON file (no database required)
 
+## Repository
+
+This project is hosted on GitHub at: https://github.com/BlakeDanielson/bartracking
+
+## Deployment
+
+The project is ready for deployment to platforms like:
+- **Vercel** (recommended for React apps)
+- **Netlify**
+- **GitHub Pages**
+
+To deploy to Vercel:
+1. Connect your GitHub repository to Vercel
+2. Vercel will automatically detect it's a Vite React app
+3. Deploy with zero configuration
+
 ## Next Steps
 
+- [ ] Deploy to production (Vercel/Netlify)
 - [ ] Add form to add/edit bars
 - [ ] Export functionality for sales planning
 - [ ] Google Places API integration for discovery
