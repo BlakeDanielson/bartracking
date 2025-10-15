@@ -14,15 +14,6 @@ const defaultIcon = new Icon({
   shadowSize: [41, 41]
 })
 
-// Priority colors
-const getPriorityColor = (priority: string) => {
-  switch (priority.toLowerCase()) {
-    case 'high': return 'bg-red-500'
-    case 'medium': return 'bg-yellow-500'
-    case 'low': return 'bg-green-500'
-    default: return 'bg-gray-500'
-  }
-}
 
 
 // AI Priority colors (slightly different shades)
@@ -45,6 +36,22 @@ const getOpenAIPriorityColor = (priority: string) => {
   }
 }
 
+// Helper function to format AI reasoning text with line breaks
+const formatAIReasoning = (text: string) => {
+  if (!text) return text;
+  
+  // Split by common sentence endings and add line breaks
+  return text
+    .replace(/([.!?])\s+/g, '$1\n\n') // Add double line breaks after sentences
+    .replace(/([;:])\s+/g, '$1\n') // Add single line breaks after colons and semicolons
+    .split('\n')
+    .map((line, index) => (
+      <p key={index} className={index > 0 ? "mt-2" : ""}>
+        {line.trim()}
+      </p>
+    ));
+}
+
 function App() {
   const [selectedPriority, setSelectedPriority] = useState<string>('all')
   const [selectedBar, setSelectedBar] = useState<any>(null)
@@ -52,7 +59,17 @@ function App() {
 
   const filteredBars = selectedPriority === 'all' 
     ? barsData.bars 
-    : barsData.bars.filter(bar => bar.priority === selectedPriority)
+    : barsData.bars.filter(bar => {
+        // Filter by AI priorities instead of manual priority
+        if (selectedPriority === 'high') {
+          return (bar as any).ai_priority === 'HIGH' || bar.openai_priority === 'HIGH';
+        } else if (selectedPriority === 'medium') {
+          return (bar as any).ai_priority === 'MEDIUM' || bar.openai_priority === 'MEDIUM';
+        } else if (selectedPriority === 'low') {
+          return (bar as any).ai_priority === 'LOW' || bar.openai_priority === 'LOW';
+        }
+        return false;
+      })
 
   return (
     <div className="h-screen flex flex-col">
@@ -67,7 +84,7 @@ function App() {
         <div className="flex flex-wrap gap-4 items-center">
           <div>
             <label className="block text-sm font-medium text-gray-700 mb-1">
-              Filter by Priority:
+              Filter by AI Priority:
             </label>
             <select 
               value={selectedPriority} 
@@ -75,9 +92,9 @@ function App() {
               className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               <option value="all">All Bars</option>
-              <option value="high">High Priority</option>
-              <option value="medium">Medium Priority</option>
-              <option value="low">Low Priority</option>
+              <option value="high">High Priority (AI)</option>
+              <option value="medium">Medium Priority (AI)</option>
+              <option value="low">Low Priority (AI)</option>
             </select>
           </div>
           
@@ -138,9 +155,6 @@ function App() {
                     <p className="text-sm text-gray-600">{bar.address}</p>
                     <p className="text-sm">{bar.phone}</p>
                     <div className="flex items-center gap-2 mt-2">
-                      <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(bar.priority)}`}>
-                        {bar.priority.toUpperCase()}
-                      </span>
                       {showAIAnalysis && (bar as any).ai_priority && (
                         <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((bar as any).ai_priority)}`}>
                           G: {(bar as any).ai_priority.toUpperCase()}
@@ -186,24 +200,23 @@ function App() {
                     {selectedBar.website}
                   </a>
                 </div>
-                <div>
-                  <label className="text-sm font-medium text-gray-700">Priority:</label>
-                  <div className="flex items-center gap-2 mt-1">
-                    <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(selectedBar.priority)}`}>
-                      {selectedBar.priority.toUpperCase()}
-                    </span>
-                    {showAIAnalysis && (selectedBar as any).ai_priority && (
-                      <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((selectedBar as any).ai_priority)}`}>
-                        G: {(selectedBar as any).ai_priority.toUpperCase()}
-                      </span>
-                    )}
-                    {showAIAnalysis && selectedBar.openai_priority && (
-                      <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
-                        O: {selectedBar.openai_priority.toUpperCase()}
-                      </span>
-                    )}
+                {showAIAnalysis && ((selectedBar as any).ai_priority || selectedBar.openai_priority) && (
+                  <div>
+                    <label className="text-sm font-medium text-gray-700">AI Priorities:</label>
+                    <div className="flex items-center gap-2 mt-1">
+                      {(selectedBar as any).ai_priority && (
+                        <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor((selectedBar as any).ai_priority)}`}>
+                          G: {(selectedBar as any).ai_priority.toUpperCase()}
+                        </span>
+                      )}
+                      {selectedBar.openai_priority && (
+                        <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
+                          O: {selectedBar.openai_priority.toUpperCase()}
+                        </span>
+                      )}
+                    </div>
                   </div>
-                </div>
+                )}
                 
                 {showAIAnalysis && ((selectedBar as any).ai_priority || selectedBar.openai_priority) && (
                   <div className="space-y-3">
@@ -227,7 +240,9 @@ function App() {
                           {(selectedBar as any).ai_reasoning && (
                             <div>
                               <label className="text-xs font-medium text-blue-700">Reasoning:</label>
-                              <p className="text-xs text-blue-600 mt-1">{(selectedBar as any).ai_reasoning}</p>
+                              <div className="text-xs text-blue-600 mt-1">
+                                {formatAIReasoning((selectedBar as any).ai_reasoning)}
+                              </div>
                             </div>
                           )}
                           
@@ -245,7 +260,9 @@ function App() {
                           {(selectedBar as any).ai_sales_notes && (
                             <div>
                               <label className="text-xs font-medium text-blue-700">Sales Notes:</label>
-                              <p className="text-xs text-blue-600 mt-1">{(selectedBar as any).ai_sales_notes}</p>
+                              <div className="text-xs text-blue-600 mt-1">
+                                {formatAIReasoning((selectedBar as any).ai_sales_notes)}
+                              </div>
                             </div>
                           )}
                         </div>
@@ -277,7 +294,9 @@ function App() {
                           {selectedBar.openai_reasoning && (
                             <div>
                               <label className="text-xs font-medium text-purple-700">Reasoning:</label>
-                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_reasoning}</p>
+                              <div className="text-xs text-purple-600 mt-1">
+                                {formatAIReasoning(selectedBar.openai_reasoning)}
+                              </div>
                             </div>
                           )}
                           
@@ -295,7 +314,9 @@ function App() {
                           {selectedBar.openai_sales_notes && (
                             <div>
                               <label className="text-xs font-medium text-purple-700">Sales Strategy:</label>
-                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_sales_notes}</p>
+                              <div className="text-xs text-purple-600 mt-1">
+                                {formatAIReasoning(selectedBar.openai_sales_notes)}
+                              </div>
                             </div>
                           )}
 
