@@ -34,7 +34,7 @@ class GeminiBarAnalyzer {
     }
     
     this.genAI = new GoogleGenerativeAI(this.apiKey);
-    this.model = this.genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
+    this.model = this.genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
     this.dataPath = path.join(__dirname, '..', 'src', 'data', 'bars.json');
   }
 
