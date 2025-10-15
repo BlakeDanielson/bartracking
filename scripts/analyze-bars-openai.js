@@ -134,6 +134,8 @@ Evaluate this bar across multiple dimensions for sales targeting:
    - Market influence and reach
    - Partnership opportunities
 
+CRITICAL: You must respond with ONLY valid JSON. No additional text, explanations, or formatting outside the JSON object.
+
 RESPONSE FORMAT (JSON only):
 {
   "priority": "HIGH|MEDIUM|LOW",
@@ -167,8 +169,7 @@ Be strategic, data-driven, and realistic about sales potential. Consider that yo
               content: prompt
             }
           ],
-          temperature: 0.3,
-          max_tokens: 1500
+          max_completion_tokens: 1500
         })
       });
 
@@ -180,12 +181,33 @@ Be strategic, data-driven, and realistic about sales potential. Consider that yo
 
       const content = data.choices[0].message.content;
       
-      // Extract JSON from response
-      const jsonMatch = content.match(/\{[\s\S]*\}/);
-      if (jsonMatch) {
-        return JSON.parse(jsonMatch[0]);
-      } else {
-        throw new Error('No valid JSON found in response');
+      // Extract JSON from response with better parsing
+      let jsonString = content.trim();
+      
+      // Try to find JSON in various formats
+      const jsonPatterns = [
+        /\{[\s\S]*\}/,  // Standard JSON object
+        /```json\s*(\{[\s\S]*?\})\s*```/,  // JSON in code blocks
+        /```\s*(\{[\s\S]*?\})\s*```/,  // JSON in generic code blocks
+      ];
+      
+      for (const pattern of jsonPatterns) {
+        const match = content.match(pattern);
+        if (match) {
+          jsonString = match[1] || match[0];
+          break;
+        }
+      }
+      
+      // Clean up the JSON string
+      jsonString = jsonString.replace(/^```json\s*/, '').replace(/\s*```$/, '');
+      
+      try {
+        return JSON.parse(jsonString);
+      } catch (parseError) {
+        console.log('Raw response:', content);
+        console.log('Extracted JSON:', jsonString);
+        throw new Error(`JSON parsing failed: ${parseError.message}`);
       }
     } catch (error) {
       console.error('OpenAI API error:', error.message);

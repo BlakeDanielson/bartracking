@@ -107,7 +107,7 @@ Be strategic, data-driven, and realistic about sales potential. Consider that yo
           'Content-Type': 'application/json'
         },
         body: JSON.stringify({
-          model: 'gpt-4o',
+          model: 'gpt-5-mini',
           messages: [
             {
               role: 'system',
@@ -118,8 +118,7 @@ Be strategic, data-driven, and realistic about sales potential. Consider that yo
               content: prompt
             }
           ],
-          temperature: 0.3,
-          max_tokens: 1500
+          max_completion_tokens: 1500
         })
       });
 
@@ -132,13 +131,33 @@ Be strategic, data-driven, and realistic about sales potential. Consider that yo
       const content = data.choices[0].message.content;
       console.log('Raw response:', content);
       
-      // Extract JSON from response
-      const jsonMatch = content.match(/\{[\s\S]*\}/);
-      if (jsonMatch) {
-        const analysis = JSON.parse(jsonMatch[0]);
+      // Extract JSON from response with better parsing
+      let jsonString = content.trim();
+      
+      // Try to find JSON in various formats
+      const jsonPatterns = [
+        /\{[\s\S]*\}/,  // Standard JSON object
+        /```json\s*(\{[\s\S]*?\})\s*```/,  // JSON in code blocks
+        /```\s*(\{[\s\S]*?\})\s*```/,  // JSON in generic code blocks
+      ];
+      
+      for (const pattern of jsonPatterns) {
+        const match = content.match(pattern);
+        if (match) {
+          jsonString = match[1] || match[0];
+          break;
+        }
+      }
+      
+      // Clean up the JSON string
+      jsonString = jsonString.replace(/^```json\s*/, '').replace(/\s*```$/, '');
+      
+      try {
+        const analysis = JSON.parse(jsonString);
         console.log('✅ Analysis:', analysis);
-      } else {
-        console.log('❌ No valid JSON found in response');
+      } catch (parseError) {
+        console.log('❌ JSON parsing failed:', parseError.message);
+        console.log('Extracted JSON:', jsonString);
       }
       
     } catch (error) {

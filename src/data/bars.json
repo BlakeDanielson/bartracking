@@ -11,7 +11,11 @@
         39.7508,
         -104.9965
       ],
-      "notes": "Great location in LoDo, multiple TVs, popular for Broncos games"
+      "notes": "Great location in LoDo, multiple TVs, popular for Broncos games",
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:53:58.406Z"
     },
     {
       "id": 2,
@@ -24,7 +28,11 @@
         39.7525,
         -104.9995
       ],
-      "notes": "Rooftop bar with great views, large screens"
+      "notes": "Rooftop bar with great views, large screens",
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:00.065Z"
     },
     {
       "id": 3,
@@ -37,7 +45,11 @@
         39.752,
         -104.99
       ],
-      "notes": "Classic sports bar, good for groups"
+      "notes": "Classic sports bar, good for groups",
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:01.699Z"
     },
     {
       "id": 4,
@@ -50,7 +62,11 @@
         39.7515,
         -104.998
       ],
-      "notes": "Historic bar, multiple floors, good atmosphere"
+      "notes": "Historic bar, multiple floors, good atmosphere",
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:04.196Z"
     },
     {
       "id": 5,
@@ -63,7 +79,11 @@
         39.755,
         -104.995
       ],
-      "notes": "Large space, good for events"
+      "notes": "Large space, good for events",
+      "openai_priority": "low",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:05.865Z"
     },
     {
       "id": 6,
@@ -87,7 +107,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:08.095Z"
     },
     {
       "id": 7,
@@ -111,7 +135,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:09.761Z"
     },
     {
       "id": 8,
@@ -140,7 +168,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:12.479Z"
     },
     {
       "id": 9,
@@ -164,7 +196,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:14.115Z"
     },
     {
       "id": 10,
@@ -187,7 +223,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:15.938Z"
     },
     {
       "id": 11,
@@ -211,7 +251,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:17.587Z"
     },
     {
       "id": 12,
@@ -235,7 +279,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:20.071Z"
     },
     {
       "id": 13,
@@ -259,7 +307,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:21.871Z"
     },
     {
       "id": 14,
@@ -286,7 +338,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:23.552Z"
     },
     {
       "id": 15,
@@ -310,7 +366,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:25.430Z"
     },
     {
       "id": 16,
@@ -334,7 +394,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:27.067Z"
     },
     {
       "id": 17,
@@ -358,7 +422,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:28.679Z"
     },
     {
       "id": 18,
@@ -379,7 +447,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:30.775Z"
     },
     {
       "id": 19,
@@ -403,7 +475,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:33.360Z"
     },
     {
       "id": 20,
@@ -429,7 +505,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:34.973Z"
     },
     {
       "id": 21,
@@ -456,7 +536,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:37.317Z"
     },
     {
       "id": 22,
@@ -481,7 +565,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:38.959Z"
     },
     {
       "id": 23,
@@ -507,7 +595,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:40.626Z"
     },
     {
       "id": 24,
@@ -533,7 +625,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:42.240Z"
     },
     {
       "id": 25,
@@ -560,7 +656,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:43.899Z"
     },
     {
       "id": 26,
@@ -583,7 +683,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:45.517Z"
     },
     {
       "id": 27,
@@ -604,7 +708,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:47.257Z"
     },
     {
       "id": 28,
@@ -628,7 +736,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:48.918Z"
     },
     {
       "id": 29,
@@ -652,7 +764,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:50.545Z"
     },
     {
       "id": 30,
@@ -676,7 +792,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:52.253Z"
     },
     {
       "id": 31,
@@ -705,7 +825,11 @@
         "point_of_interest",
         "store",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:53.879Z"
     },
     {
       "id": 32,
@@ -730,7 +854,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:55.501Z"
     },
     {
       "id": 33,
@@ -753,7 +881,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:57.331Z"
     },
     {
       "id": 34,
@@ -779,7 +911,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:54:58.967Z"
     },
     {
       "id": 35,
@@ -803,7 +939,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:00.083Z"
     },
     {
       "id": 36,
@@ -827,7 +967,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:01.865Z"
     },
     {
       "id": 37,
@@ -848,7 +992,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:03.507Z"
     },
     {
       "id": 38,
@@ -877,7 +1025,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:05.143Z"
     },
     {
       "id": 39,
@@ -898,7 +1050,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:06.837Z"
     },
     {
       "id": 40,
@@ -927,7 +1083,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:08.508Z"
     },
     {
       "id": 41,
@@ -951,7 +1111,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:10.317Z"
     },
     {
       "id": 42,
@@ -978,7 +1142,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:11.981Z"
     },
     {
       "id": 43,
@@ -1009,7 +1177,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:13.609Z"
     },
     {
       "id": 44,
@@ -1036,7 +1208,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:15.244Z"
     },
     {
       "id": 45,
@@ -1060,7 +1236,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:16.870Z"
     },
     {
       "id": 46,
@@ -1085,7 +1265,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:18.500Z"
     },
     {
       "id": 47,
@@ -1112,7 +1296,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:20.116Z"
     },
     {
       "id": 48,
@@ -1136,7 +1324,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:21.760Z"
     },
     {
       "id": 49,
@@ -1160,7 +1352,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:23.416Z"
     },
     {
       "id": 50,
@@ -1185,7 +1381,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:25.067Z"
     },
     {
       "id": 51,
@@ -1206,7 +1406,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:26.753Z"
     },
     {
       "id": 52,
@@ -1231,7 +1435,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:28.543Z"
     },
     {
       "id": 53,
@@ -1254,7 +1462,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:30.156Z"
     },
     {
       "id": 54,
@@ -1280,7 +1492,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:31.830Z"
     },
     {
       "id": 55,
@@ -1303,7 +1519,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:33.482Z"
     },
     {
       "id": 56,
@@ -1326,7 +1546,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:35.150Z"
     },
     {
       "id": 57,
@@ -1350,7 +1574,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:36.819Z"
     },
     {
       "id": 58,
@@ -1374,7 +1602,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:38.435Z"
     },
     {
       "id": 59,
@@ -1398,7 +1630,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:40.097Z"
     },
     {
       "id": 60,
@@ -1422,7 +1658,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:41.710Z"
     },
     {
       "id": 61,
@@ -1451,7 +1691,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:43.334Z"
     },
     {
       "id": 62,
@@ -1474,7 +1718,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:44.996Z"
     },
     {
       "id": 63,
@@ -1499,7 +1747,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:46.639Z"
     },
     {
       "id": 64,
@@ -1524,7 +1776,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:48.288Z"
     },
     {
       "id": 65,
@@ -1550,7 +1806,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:49.943Z"
     },
     {
       "id": 66,
@@ -1574,7 +1834,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:51.593Z"
     },
     {
       "id": 67,
@@ -1599,7 +1863,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:53.261Z"
     },
     {
       "id": 68,
@@ -1620,7 +1888,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:54.872Z"
     },
     {
       "id": 69,
@@ -1644,7 +1916,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:56.500Z"
     },
     {
       "id": 70,
@@ -1665,7 +1941,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:58.117Z"
     },
     {
       "id": 71,
@@ -1690,7 +1970,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:56:59.865Z"
     },
     {
       "id": 72,
@@ -1712,7 +1996,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:01.508Z"
     },
     {
       "id": 73,
@@ -1736,7 +2024,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:03.135Z"
     },
     {
       "id": 74,
@@ -1765,7 +2057,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:04.782Z"
     },
     {
       "id": 75,
@@ -1789,7 +2085,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:06.793Z"
     },
     {
       "id": 76,
@@ -1813,7 +2113,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:08.421Z"
     },
     {
       "id": 77,
@@ -1837,7 +2141,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:10.077Z"
     },
     {
       "id": 78,
@@ -1861,7 +2169,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:11.716Z"
     },
     {
       "id": 79,
@@ -1885,7 +2197,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:13.334Z"
     },
     {
       "id": 80,
@@ -1909,7 +2225,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:14.976Z"
     },
     {
       "id": 81,
@@ -1934,7 +2254,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:16.639Z"
     },
     {
       "id": 82,
@@ -1960,7 +2284,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:18.311Z"
     },
     {
       "id": 83,
@@ -1983,7 +2311,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:19.959Z"
     },
     {
       "id": 84,
@@ -2008,7 +2340,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:21.594Z"
     },
     {
       "id": 85,
@@ -2029,7 +2365,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:23.271Z"
     },
     {
       "id": 86,
@@ -2054,7 +2394,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:24.915Z"
     },
     {
       "id": 87,
@@ -2077,7 +2421,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:26.580Z"
     },
     {
       "id": 88,
@@ -2101,7 +2449,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:28.593Z"
     },
     {
       "id": 89,
@@ -2125,7 +2477,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:30.241Z"
     },
     {
       "id": 90,
@@ -2149,7 +2505,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:31.864Z"
     },
     {
       "id": 91,
@@ -2175,7 +2535,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:35.736Z"
     },
     {
       "id": 92,
@@ -2199,7 +2563,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:37.379Z"
     },
     {
       "id": 93,
@@ -2220,7 +2588,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:39.055Z"
     },
     {
       "id": 94,
@@ -2244,7 +2616,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:40.741Z"
     },
     {
       "id": 95,
@@ -2268,7 +2644,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:42.424Z"
     },
     {
       "id": 96,
@@ -2292,7 +2672,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:44.081Z"
     },
     {
       "id": 97,
@@ -2319,7 +2703,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:46.564Z"
     },
     {
       "id": 98,
@@ -2344,7 +2732,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:48.198Z"
     },
     {
       "id": 99,
@@ -2369,7 +2761,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:49.882Z"
     },
     {
       "id": 100,
@@ -2400,7 +2796,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:51.505Z"
     },
     {
       "id": 101,
@@ -2429,7 +2829,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:53.165Z"
     },
     {
       "id": 102,
@@ -2452,7 +2856,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:54.828Z"
     },
     {
       "id": 103,
@@ -2479,7 +2887,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:56.546Z"
     },
     {
       "id": 104,
@@ -2505,7 +2917,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:58.162Z"
     },
     {
       "id": 105,
@@ -2528,7 +2944,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:57:59.825Z"
     },
     {
       "id": 106,
@@ -2549,7 +2969,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:01.455Z"
     },
     {
       "id": 107,
@@ -2573,7 +2997,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:03.095Z"
     },
     {
       "id": 108,
@@ -2600,7 +3028,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:04.717Z"
     },
     {
       "id": 109,
@@ -2627,7 +3059,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:06.444Z"
     },
     {
       "id": 110,
@@ -2651,7 +3087,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:08.307Z"
     },
     {
       "id": 111,
@@ -2675,7 +3115,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:09.932Z"
     },
     {
       "id": 112,
@@ -2699,7 +3143,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:11.663Z"
     },
     {
       "id": 113,
@@ -2724,7 +3172,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:13.401Z"
     },
     {
       "id": 114,
@@ -2749,7 +3201,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:15.035Z"
     },
     {
       "id": 115,
@@ -2770,7 +3226,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:16.699Z"
     },
     {
       "id": 116,
@@ -2793,7 +3253,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:18.362Z"
     },
     {
       "id": 117,
@@ -2819,7 +3283,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:20.165Z"
     },
     {
       "id": 118,
@@ -2842,7 +3310,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:21.793Z"
     },
     {
       "id": 119,
@@ -2865,7 +3337,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:23.448Z"
     },
     {
       "id": 120,
@@ -2889,7 +3365,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:25.053Z"
     },
     {
       "id": 121,
@@ -2913,7 +3393,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:26.713Z"
     },
     {
       "id": 122,
@@ -2936,7 +3420,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:28.325Z"
     },
     {
       "id": 123,
@@ -2958,7 +3446,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:30.005Z"
     },
     {
       "id": 124,
@@ -2981,7 +3473,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:31.640Z"
     },
     {
       "id": 125,
@@ -3005,7 +3501,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:33.325Z"
     },
     {
       "id": 126,
@@ -3029,7 +3529,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:34.985Z"
     },
     {
       "id": 127,
@@ -3058,7 +3562,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:36.618Z"
     },
     {
       "id": 128,
@@ -3082,7 +3590,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:38.339Z"
     },
     {
       "id": 129,
@@ -3108,7 +3620,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:39.953Z"
     },
     {
       "id": 130,
@@ -3133,7 +3649,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:41.573Z"
     },
     {
       "id": 131,
@@ -3159,7 +3679,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:43.299Z"
     },
     {
       "id": 132,
@@ -3184,7 +3708,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:44.946Z"
     },
     {
       "id": 133,
@@ -3205,7 +3733,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:46.624Z"
     },
     {
       "id": 134,
@@ -3227,7 +3759,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:48.289Z"
     },
     {
       "id": 135,
@@ -3251,7 +3787,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:49.918Z"
     },
     {
       "id": 136,
@@ -3272,7 +3812,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:51.544Z"
     },
     {
       "id": 137,
@@ -3296,7 +3840,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:53.183Z"
     },
     {
       "id": 138,
@@ -3320,7 +3868,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:54.821Z"
     },
     {
       "id": 139,
@@ -3341,7 +3893,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:56.489Z"
     },
     {
       "id": 140,
@@ -3370,7 +3926,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:58.165Z"
     },
     {
       "id": 141,
@@ -3397,7 +3957,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:58:59.807Z"
     },
     {
       "id": 142,
@@ -3421,7 +3985,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:01.651Z"
     },
     {
       "id": 143,
@@ -3445,7 +4013,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:03.280Z"
     },
     {
       "id": 144,
@@ -3469,7 +4041,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:04.916Z"
     },
     {
       "id": 145,
@@ -3495,7 +4071,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:06.542Z"
     },
     {
       "id": 146,
@@ -3518,7 +4098,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:08.382Z"
     },
     {
       "id": 147,
@@ -3542,7 +4126,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:10.029Z"
     },
     {
       "id": 148,
@@ -3566,7 +4154,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:11.656Z"
     },
     {
       "id": 149,
@@ -3592,7 +4184,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:13.316Z"
     },
     {
       "id": 150,
@@ -3617,7 +4213,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:14.996Z"
     },
     {
       "id": 151,
@@ -3641,7 +4241,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:16.653Z"
     },
     {
       "id": 152,
@@ -3662,7 +4266,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:18.309Z"
     },
     {
       "id": 153,
@@ -3686,7 +4294,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:19.983Z"
     },
     {
       "id": 154,
@@ -3710,7 +4322,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:22.793Z"
     },
     {
       "id": 155,
@@ -3737,7 +4353,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:24.444Z"
     },
     {
       "id": 156,
@@ -3762,7 +4382,11 @@
         "point_of_interest",
         "food",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:26.077Z"
     },
     {
       "id": 157,
@@ -3783,7 +4407,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:27.732Z"
     },
     {
       "id": 158,
@@ -3807,7 +4435,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:30.977Z"
     },
     {
       "id": 159,
@@ -3831,7 +4463,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:32.648Z"
     },
     {
       "id": 160,
@@ -3855,7 +4491,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:34.301Z"
     },
     {
       "id": 161,
@@ -3880,7 +4520,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:35.977Z"
     },
     {
       "id": 162,
@@ -3905,7 +4549,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:37.616Z"
     },
     {
       "id": 163,
@@ -3929,7 +4577,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:39.300Z"
     },
     {
       "id": 164,
@@ -3960,7 +4612,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:40.967Z"
     },
     {
       "id": 165,
@@ -3989,7 +4645,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:42.623Z"
     },
     {
       "id": 166,
@@ -4012,7 +4672,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:44.275Z"
     },
     {
       "id": 167,
@@ -4039,7 +4703,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:45.927Z"
     },
     {
       "id": 168,
@@ -4065,7 +4733,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:47.569Z"
     },
     {
       "id": 169,
@@ -4088,7 +4760,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:49.200Z"
     },
     {
       "id": 170,
@@ -4112,7 +4788,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:50.821Z"
     },
     {
       "id": 171,
@@ -4133,7 +4813,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:52.456Z"
     },
     {
       "id": 172,
@@ -4157,7 +4841,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:54.114Z"
     },
     {
       "id": 173,
@@ -4184,7 +4872,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:55.749Z"
     },
     {
       "id": 174,
@@ -4211,7 +4903,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:57.428Z"
     },
     {
       "id": 175,
@@ -4235,7 +4931,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T18:59:59.069Z"
     },
     {
       "id": 176,
@@ -4259,7 +4959,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:00.707Z"
     },
     {
       "id": 177,
@@ -4283,7 +4987,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:02.383Z"
     },
     {
       "id": 178,
@@ -4308,7 +5016,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:04.034Z"
     },
     {
       "id": 179,
@@ -4333,7 +5045,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:05.686Z"
     },
     {
       "id": 180,
@@ -4354,7 +5070,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:07.614Z"
     },
     {
       "id": 181,
@@ -4377,7 +5097,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:09.257Z"
     },
     {
       "id": 182,
@@ -4403,7 +5127,11 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:10.928Z"
     },
     {
       "id": 183,
@@ -4426,7 +5154,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "medium",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:12.600Z"
     },
     {
       "id": 184,
@@ -4449,7 +5181,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:14.245Z"
     },
     {
       "id": 185,
@@ -4473,7 +5209,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:15.888Z"
     },
     {
       "id": 186,
@@ -4497,7 +5237,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:19.054Z"
     },
     {
       "id": 187,
@@ -4520,7 +5264,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:20.755Z"
     },
     {
       "id": 188,
@@ -4543,7 +5291,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:22.434Z"
     },
     {
       "id": 189,
@@ -4565,7 +5317,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:24.164Z"
     },
     {
       "id": 190,
@@ -4589,7 +5345,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:25.844Z"
     },
     {
       "id": 191,
@@ -4613,7 +5373,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:27.537Z"
     },
     {
       "id": 192,
@@ -4637,7 +5401,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:29.177Z"
     },
     {
       "id": 193,
@@ -4666,7 +5434,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:30.798Z"
     },
     {
       "id": 194,
@@ -4692,7 +5464,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:32.454Z"
     },
     {
       "id": 195,
@@ -4717,7 +5493,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:34.147Z"
     },
     {
       "id": 196,
@@ -4742,7 +5522,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:35.830Z"
     },
     {
       "id": 197,
@@ -4768,7 +5552,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:37.462Z"
     },
     {
       "id": 198,
@@ -4792,7 +5580,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:39.107Z"
     },
     {
       "id": 199,
@@ -4817,7 +5609,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:40.760Z"
     },
     {
       "id": 200,
@@ -4838,7 +5634,11 @@
         "bar",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:42.454Z"
     },
     {
       "id": 201,
@@ -4862,7 +5662,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:44.111Z"
     },
     {
       "id": 202,
@@ -4887,7 +5691,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:45.778Z"
     },
     {
       "id": 203,
@@ -4911,7 +5719,11 @@
         "food",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:47.455Z"
     },
     {
       "id": 204,
@@ -4933,9 +5745,14 @@
         "event_venue",
         "point_of_interest",
         "establishment"
-      ]
+      ],
+      "openai_priority": "high",
+      "openai_reasoning": "Analysis failed - using existing priority",
+      "openai_confidence": 50,
+      "openai_analysis_date": "2025-10-15T19:00:49.468Z"
     }
   ],
   "nextId": 205,
-  "lastUpdated": "2025-10-15T18:40:43.100Z"
+  "lastUpdated": "2025-10-15T18:40:43.100Z",
+  "lastOpenAIAnalyzed": "2025-10-15T19:00:50.971Z"
 }
