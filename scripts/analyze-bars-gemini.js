@@ -46,7 +46,7 @@ class GeminiBarAnalyzer {
     
     console.log(`Analyzing ${bars.length} bars...\n`);
     
-    const analyzedBars = [];
+    let processedCount = 0;
     
     for (let i = 0; i < bars.length; i++) {
       const bar = bars[i];
@@ -62,32 +62,35 @@ class GeminiBarAnalyzer {
           ai_analysis_date: new Date().toISOString()
         };
         
-        analyzedBars.push(updatedBar);
-        console.log(`  ✅ ${analysis.priority.toUpperCase()} priority (${analysis.confidence}% confidence)`);
+        // Update the specific bar in the data
+        bars[i] = updatedBar;
+        
+        // Save immediately after each analysis
+        const updatedData = {
+          ...data,
+          bars: bars,
+          lastAnalyzed: new Date().toISOString()
+        };
+        
+        fs.writeFileSync(this.dataPath, JSON.stringify(updatedData, null, 2));
+        
+        console.log(`  ✅ ${analysis.priority.toUpperCase()} priority (${analysis.confidence}% confidence) - Saved`);
+        processedCount++;
         
         // Rate limiting - be nice to Gemini
         await this.delay(1000);
         
       } catch (error) {
         console.error(`❌ Error analyzing ${bar.name}:`, error.message);
-        // Keep original bar data if analysis fails
-        analyzedBars.push(bar);
+        // Keep original bar data if analysis fails - no need to update file
+        processedCount++;
       }
     }
     
-    console.log(`\n🎉 Analysis complete! Analyzed ${analyzedBars.length} bars`);
+    console.log(`\n🎉 Analysis complete! Processed ${processedCount} bars`);
+    console.log(`💾 All updates saved to bars.json`);
     
-    // Save updated data
-    const updatedData = {
-      ...data,
-      bars: analyzedBars,
-      lastAnalyzed: new Date().toISOString()
-    };
-    
-    fs.writeFileSync(this.dataPath, JSON.stringify(updatedData, null, 2));
-    console.log(`💾 Updated bars.json with AI analysis`);
-    
-    return analyzedBars;
+    return bars;
   }
 
   async analyzeBar(bar) {
