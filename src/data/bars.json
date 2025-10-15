@@ -1,0 +1,4941 @@
+{
+  "bars": [
+    {
+      "id": 1,
+      "name": "Sports Column",
+      "address": "1930 Blake St, Denver, CO 80202",
+      "phone": "(303) 293-9600",
+      "website": "https://sportscolumn.com",
+      "priority": "high",
+      "coordinates": [
+        39.7508,
+        -104.9965
+      ],
+      "notes": "Great location in LoDo, multiple TVs, popular for Broncos games"
+    },
+    {
+      "id": 2,
+      "name": "ViewHouse Ballpark",
+      "address": "2015 Market St, Denver, CO 80205",
+      "phone": "(303) 292-8444",
+      "website": "https://viewhouse.com",
+      "priority": "high",
+      "coordinates": [
+        39.7525,
+        -104.9995
+      ],
+      "notes": "Rooftop bar with great views, large screens"
+    },
+    {
+      "id": 3,
+      "name": "Jackson's Sports Bar",
+      "address": "1520 20th St, Denver, CO 80202",
+      "phone": "(303) 297-4333",
+      "website": "https://jacksonssportsbar.com",
+      "priority": "medium",
+      "coordinates": [
+        39.752,
+        -104.99
+      ],
+      "notes": "Classic sports bar, good for groups"
+    },
+    {
+      "id": 4,
+      "name": "The Tavern Downtown",
+      "address": "1949 Larimer St, Denver, CO 80202",
+      "phone": "(303) 299-3111",
+      "website": "https://thetaverndenver.com",
+      "priority": "medium",
+      "coordinates": [
+        39.7515,
+        -104.998
+      ],
+      "notes": "Historic bar, multiple floors, good atmosphere"
+    },
+    {
+      "id": 5,
+      "name": "Blake Street Tavern",
+      "address": "2301 Blake St, Denver, CO 80205",
+      "phone": "(303) 297-1600",
+      "website": "https://blakestreettavern.com",
+      "priority": "low",
+      "coordinates": [
+        39.755,
+        -104.995
+      ],
+      "notes": "Large space, good for events"
+    },
+    {
+      "id": 6,
+      "name": "Mountain Pass Sports Bar",
+      "address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+      "phone": "(720) 574-1470",
+      "website": "https://www.marriott.com/hotels/hotel-information/restaurant/dengr-gaylord-rockies-resort-and-convention-center/",
+      "priority": "high",
+      "coordinates": [
+        39.817222099999995,
+        -104.7523863
+      ],
+      "notes": "Rating: 4.8/5 (3430 reviews)",
+      "google_place_id": "ChIJ20h7k9ZnbIcRhq3bvWpCVMQ",
+      "rating": 4.8,
+      "user_ratings_total": 3430,
+      "types": [
+        "wine_bar",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Mountain Pass Sports Bar",
+      "address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+      "phone": "(720) 574-1470",
+      "website": "https://www.marriott.com/hotels/hotel-information/restaurant/dengr-gaylord-rockies-resort-and-convention-center/",
+      "priority": "high",
+      "coordinates": [
+        39.817222099999995,
+        -104.7523863
+      ],
+      "notes": "Rating: 4.8/5 (3430 reviews)",
+      "google_place_id": "ChIJ20h7k9ZnbIcRhq3bvWpCVMQ",
+      "rating": 4.8,
+      "user_ratings_total": 3430,
+      "types": [
+        "wine_bar",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Legends of Aurora Sports Grill",
+      "address": "13690 E Iliff Ave, Aurora, CO 80014, USA",
+      "phone": "(303) 671-0560",
+      "website": "http://legendsofaurora.com/",
+      "priority": "high",
+      "coordinates": [
+        39.674323699999995,
+        -104.8321919
+      ],
+      "notes": "Rating: 4.4/5 (1887 reviews)",
+      "google_place_id": "ChIJMYEx6ByIbIcR2BVJD4fN-so",
+      "rating": 4.4,
+      "user_ratings_total": 1887,
+      "types": [
+        "bar_and_grill",
+        "pizza_restaurant",
+        "karaoke",
+        "night_club",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "The Sportsbook Bar & Grill Highlands Ranch",
+      "address": "52 Springer Dr, Highlands Ranch, CO 80129, USA",
+      "phone": "(720) 762-5896",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.559188000000006,
+        -104.9883576
+      ],
+      "notes": "Rating: 4.4/5 (526 reviews)",
+      "google_place_id": "ChIJT2yuVieDbIcRwWLl82DQkoU",
+      "rating": 4.4,
+      "user_ratings_total": 526,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "The 303 Sports Grill Lone Tree",
+      "address": "9228 Park Meadows Dr, Lone Tree, CO 80124, USA",
+      "phone": "(303) 284-4228",
+      "website": "https://303sportsgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5543797,
+        -104.88305410000001
+      ],
+      "notes": "Rating: 4.7/5 (96 reviews)",
+      "google_place_id": "ChIJn2ECH5uFbIcRYfT2fULB9io",
+      "rating": 4.7,
+      "user_ratings_total": 96,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Bubba's 33",
+      "address": "2270 S Parker Rd, Aurora, CO 80231, USA",
+      "phone": "(303) 360-9933",
+      "website": "https://www.bubbas33.com/location/bubbas-33-auroraco/detail?utm_source=listing&utm_medium=search",
+      "priority": "high",
+      "coordinates": [
+        39.675855999999996,
+        -104.87101609999999
+      ],
+      "notes": "Rating: 4.4/5 (4125 reviews)",
+      "google_place_id": "ChIJRfxq_WB9bIcRH3bIC2dWC1Y",
+      "rating": 4.4,
+      "user_ratings_total": 4125,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Stoney's Bar and Grill",
+      "address": "1111 Lincoln St, Denver, CO 80203, USA",
+      "phone": "(303) 830-6839",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-bar-and-grill",
+      "priority": "high",
+      "coordinates": [
+        39.7342314,
+        -104.986504
+      ],
+      "notes": "Rating: 4.4/5 (2496 reviews)",
+      "google_place_id": "ChIJfaIaDip_bIcRFzwCojaHsu8",
+      "rating": 4.4,
+      "user_ratings_total": 2496,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Twin Peaks",
+      "address": "8840 E Arapahoe Rd, Centennial, CO 80112, USA",
+      "phone": "(303) 779-8946",
+      "website": "https://twinpeaksrestaurant.com/locations/arapahoe-co",
+      "priority": "high",
+      "coordinates": [
+        39.5942406,
+        -104.88642639999999
+      ],
+      "notes": "Rating: 4.6/5 (8671 reviews)",
+      "google_place_id": "ChIJby-StH6GbIcRQXA5a6U1oCI",
+      "rating": 4.6,
+      "user_ratings_total": 8671,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Yard House",
+      "address": "8437 Park Meadows Center Dr, Lone Tree, CO 80124, USA",
+      "phone": "(303) 790-7453",
+      "website": "https://www.yardhouse.com/locations/co/lone-tree/lone-tree-park-meadows-mall/8339?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:lone-tree-co-8339_pl:locurl_rd:1037",
+      "priority": "high",
+      "coordinates": [
+        39.56169,
+        -104.8784
+      ],
+      "notes": "Rating: 4.4/5 (2935 reviews)",
+      "google_place_id": "ChIJp5IYpqSFbIcRiLp7OwIP10M",
+      "rating": 4.4,
+      "user_ratings_total": 2935,
+      "types": [
+        "vegetarian_restaurant",
+        "bar_and_grill",
+        "meal_takeaway",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "30/70 Sports Bar & Grill",
+      "address": "1885 W 120th Ave #1300, Westminster, CO 80234, USA",
+      "phone": "(303) 955-6818",
+      "website": "http://3070sportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.9157574,
+        -105.0100712
+      ],
+      "notes": "Rating: 4.2/5 (947 reviews)",
+      "google_place_id": "ChIJ__9vsOp1bIcRWJqMCh7YkVQ",
+      "rating": 4.2,
+      "user_ratings_total": 947,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "The Sportsbook Bar and Grill DTC",
+      "address": "9660 E Arapahoe Rd, Greenwood Village, CO 80112, USA",
+      "phone": "(303) 799-1300",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5936167,
+        -104.877246
+      ],
+      "notes": "Rating: 4.4/5 (1526 reviews)",
+      "google_place_id": "ChIJVe3W6XaGbIcRI6FH28WxNTo",
+      "rating": 4.4,
+      "user_ratings_total": 1526,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "The Hound",
+      "address": "3575 S Yosemite St, Denver, CO 80237, USA",
+      "phone": "(303) 694-0454",
+      "website": "http://thehoundpub.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6511947,
+        -104.88571209999999
+      ],
+      "notes": "Rating: 4.4/5 (662 reviews)",
+      "google_place_id": "ChIJRV67naKHbIcRNaCuzpdeiyY",
+      "rating": 4.4,
+      "user_ratings_total": 662,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "In the Zone Sports Bar & Grill",
+      "address": "15600 W 44th Ave, Golden, CO 80403, USA",
+      "phone": "(303) 279-3888",
+      "website": "https://www.inthezonebar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.775461299999996,
+        -105.17559969999999
+      ],
+      "notes": "Rating: 4.1/5 (778 reviews)",
+      "google_place_id": "ChIJG8Cn4nSFa4cRnyzA6yiAQFM",
+      "rating": 4.1,
+      "user_ratings_total": 778,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Scooters Sports Bar & Grill",
+      "address": "13698 E Alameda Ave, Aurora, CO 80012, USA",
+      "phone": "(303) 366-0019",
+      "website": "http://www.scooterssportsbarandgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7099914,
+        -104.8287051
+      ],
+      "notes": "Rating: 4.3/5 (1365 reviews)",
+      "google_place_id": "ChIJn4D_gdtibIcRSXtZcNixfJ0",
+      "rating": 4.3,
+      "user_ratings_total": 1365,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Tom's Watch Bar - Coors Field",
+      "address": "1601 19th St Unit 100, Denver, CO 80202, USA",
+      "phone": "(303) 872-7557",
+      "website": "https://tomswatchbar.com/denver-coors-field/",
+      "priority": "high",
+      "coordinates": [
+        39.7544854,
+        -104.9967483
+      ],
+      "notes": "Rating: 4.8/5 (6646 reviews)",
+      "google_place_id": "ChIJedEujDV5bIcRB1SGOdPEoqY",
+      "rating": 4.8,
+      "user_ratings_total": 6646,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Piazza's Italian Restaurant & Sportsbar",
+      "address": "1770 S Buckley Rd, Aurora, CO 80017, USA",
+      "phone": "(720) 379-7124",
+      "website": "https://piazzassportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6833417,
+        -104.78934439999999
+      ],
+      "notes": "Rating: 4.5/5 (364 reviews)",
+      "google_place_id": "ChIJL38HBAhjbIcRXzB8N2plrcg",
+      "rating": 4.5,
+      "user_ratings_total": 364,
+      "types": [
+        "italian_restaurant",
+        "sports_complex",
+        "sports_activity_location",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Noonan's Sports Bar & Grill",
+      "address": "13521 E Iliff Ave, Aurora, CO 80014, USA",
+      "phone": "(720) 246-0309",
+      "website": "http://noonanssportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6755871,
+        -104.83369669999999
+      ],
+      "notes": "Rating: 4.3/5 (1250 reviews)",
+      "google_place_id": "ChIJ4eRKzQKIbIcR_Zl_6SsC2fU",
+      "rating": 4.3,
+      "user_ratings_total": 1250,
+      "types": [
+        "american_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "The Cherry Cricket",
+      "address": "2641 E 2nd Ave, Denver, CO 80206, USA",
+      "phone": "(303) 322-7666",
+      "website": "https://cherrycricket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.719586299999996,
+        -104.9563501
+      ],
+      "notes": "Rating: 4.5/5 (6345 reviews)",
+      "google_place_id": "ChIJIzsCgJZ-bIcRJ8wt6D2vSoQ",
+      "rating": 4.5,
+      "user_ratings_total": 6345,
+      "types": [
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Stoney's Uptown Joint",
+      "address": "1035 E 17th Ave, Denver, CO 80218, USA",
+      "phone": "(720) 485-5503",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-uptown-joint",
+      "priority": "high",
+      "coordinates": [
+        39.7434583,
+        -104.97370509999999
+      ],
+      "notes": "Rating: 4.5/5 (1046 reviews)",
+      "google_place_id": "ChIJ3ZKpdjJ5bIcR9SzF7keSe0Q",
+      "rating": 4.5,
+      "user_ratings_total": 1046,
+      "types": [
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Yard House",
+      "address": "1555 Court Pl, Denver, CO 80202, USA",
+      "phone": "(303) 572-9273",
+      "website": "https://www.yardhouse.com/locations/co/denver/denver-sheraton-downtown/8329?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:denver-co-8329_pl:locurl_rd:1027",
+      "priority": "high",
+      "coordinates": [
+        39.7428271,
+        -104.98958809999999
+      ],
+      "notes": "Rating: 4.4/5 (6193 reviews)",
+      "google_place_id": "ChIJrXKvMdR4bIcR5EK3EkEjxwo",
+      "rating": 4.4,
+      "user_ratings_total": 6193,
+      "types": [
+        "vegetarian_restaurant",
+        "bar_and_grill",
+        "meal_takeaway",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "BJ's Restaurant & Brewhouse",
+      "address": "14442 E Cedar Ave, Aurora, CO 80012, USA",
+      "phone": "(303) 366-3550",
+      "website": "https://www.bjsrestaurants.com/locations/co/aurora?utm_source=google&utm_medium=organic&utm_campaign=google_my_business",
+      "priority": "high",
+      "coordinates": [
+        39.712417099999996,
+        -104.8197967
+      ],
+      "notes": "Rating: 4/5 (3336 reviews)",
+      "google_place_id": "ChIJ05thEOdibIcRkithk7HVheI",
+      "rating": 4,
+      "user_ratings_total": 3336,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "The 99ers Sports Bar",
+      "address": "909 E Colfax Ave, Denver, CO 80218, USA",
+      "phone": "(720) 573-9581",
+      "website": "http://www.the99erssportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7401907,
+        -104.9756448
+      ],
+      "notes": "Rating: 4.9/5 (86 reviews)",
+      "google_place_id": "ChIJkzzPA6x5bIcRtAWA-saSl0s",
+      "rating": 4.9,
+      "user_ratings_total": 86,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Society Sports and Spirits",
+      "address": "1434 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 517-7303",
+      "website": "http://www.societydenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.749086299999995,
+        -105.0008233
+      ],
+      "notes": "Rating: 4.6/5 (1050 reviews)",
+      "google_place_id": "ChIJz8T2UsR4bIcRSmwEIMluO2s",
+      "rating": 4.6,
+      "user_ratings_total": 1050,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Jackson's LODO",
+      "address": "1520 20th St, Denver, CO 80202, USA",
+      "phone": "(303) 298-7625",
+      "website": "https://www.jacksonslodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754511699999995,
+        -104.9950794
+      ],
+      "notes": "Rating: 4.2/5 (1724 reviews)",
+      "google_place_id": "ChIJtdZf_Nx4bIcRyw74Mfs3USA",
+      "rating": 4.2,
+      "user_ratings_total": 1724,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Number Thirty Eight",
+      "address": "3560 Chestnut Pl, Denver, CO 80216, USA",
+      "phone": "(303) 493-6651",
+      "website": "http://nmbr38.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7724082,
+        -104.97940109999999
+      ],
+      "notes": "Rating: 4.3/5 (1070 reviews)",
+      "google_place_id": "ChIJq6pqfAR5bIcRTeUWs5sBtt4",
+      "rating": 4.3,
+      "user_ratings_total": 1070,
+      "types": [
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Culinary Dropout",
+      "address": "4141 E 9th Ave, Denver, CO 80220, USA",
+      "phone": "(720) 779-0190",
+      "website": "https://www.culinarydropout.com/locations/denver-co/?utm_source=Google&utm_medium=Organic&utm_campaign=Maps",
+      "priority": "high",
+      "coordinates": [
+        39.7311775,
+        -104.9390615
+      ],
+      "notes": "Rating: 4.4/5 (2102 reviews)",
+      "google_place_id": "ChIJ31UE2n1_bIcR1VeAa08lGkI",
+      "rating": 4.4,
+      "user_ratings_total": 2102,
+      "types": [
+        "american_restaurant",
+        "hamburger_restaurant",
+        "brunch_restaurant",
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food_store",
+        "food",
+        "point_of_interest",
+        "store",
+        "establishment"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "The Fainting Goat Pub",
+      "address": "846 Broadway, Denver, CO 80203, USA",
+      "phone": "(855) 681-7817",
+      "website": "http://thefaintinggoatdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.729968,
+        -104.987174
+      ],
+      "notes": "Rating: 4.3/5 (910 reviews)",
+      "google_place_id": "ChIJQWcQOCh_bIcRCQyVNFvTGZo",
+      "rating": 4.3,
+      "user_ratings_total": 910,
+      "types": [
+        "bar_and_grill",
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Origins Sports Bar & Grill",
+      "address": "266 S Downing St Unit B, Denver, CO 80209, USA",
+      "phone": "(303) 635-6691",
+      "website": "https://www.originsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7117492,
+        -104.9729299
+      ],
+      "notes": "Rating: 4.4/5 (70 reviews)",
+      "google_place_id": "ChIJDajH0jl_bIcRMCz9sFLYXps",
+      "rating": 4.4,
+      "user_ratings_total": 70,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "F1 Arcade Denver",
+      "address": "2734 Walnut St, Denver, CO 80205, USA",
+      "phone": "(720) 776-3131",
+      "website": "https://f1arcade.com/us/denver?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_term=denver",
+      "priority": "high",
+      "coordinates": [
+        39.7606754,
+        -104.9841297
+      ],
+      "notes": "Rating: 4.4/5 (198 reviews)",
+      "google_place_id": "ChIJQ1QmLwB5bIcRYVb6stUGEMs",
+      "rating": 4.4,
+      "user_ratings_total": 198,
+      "types": [
+        "bar",
+        "video_arcade",
+        "bar_and_grill",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Viewhouse Ballpark",
+      "address": "2015 Market St, Denver, CO 80205, USA",
+      "phone": "(720) 878-2015",
+      "website": "https://www.viewhouse.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7540756,
+        -104.99330979999999
+      ],
+      "notes": "Rating: 4.4/5 (10320 reviews)",
+      "google_place_id": "ChIJ8xSPRtx4bIcRjRU0wgaF2gE",
+      "rating": 4.4,
+      "user_ratings_total": 10320,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Tap Fourteen - Rooftop Beer Garden",
+      "address": "1920 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 513-3095",
+      "website": "https://www.tapfourteen.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7534662,
+        -104.9949013
+      ],
+      "notes": "Rating: 4.4/5 (1770 reviews)",
+      "google_place_id": "ChIJkbIy89x4bIcRNjSB-QjN-W4",
+      "rating": 4.4,
+      "user_ratings_total": 1770,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Joe Willy's on Broadway",
+      "address": "1310 S Broadway, Denver, CO 80210, USA",
+      "phone": "(720) 769-6217",
+      "website": "https://joewillysonbroadway.com/",
+      "priority": "high",
+      "coordinates": [
+        39.692752,
+        -104.98711349999999
+      ],
+      "notes": "Rating: 4.5/5 (126 reviews)",
+      "google_place_id": "ChIJu1KxEAB_bIcRztLJW2XESWU",
+      "rating": 4.5,
+      "user_ratings_total": 126,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "5 on Lawrence",
+      "address": "2020 Lawrence St A, Denver, CO 80205, USA",
+      "phone": "(303) 954-8276",
+      "website": "https://5onlawrence.com/",
+      "priority": "medium",
+      "coordinates": [
+        39.7528358,
+        -104.9906089
+      ],
+      "notes": "Rating: 4.6/5 (46 reviews)",
+      "google_place_id": "ChIJNztN5dJ5bIcRCW4a79pic5I",
+      "rating": 4.6,
+      "user_ratings_total": 46,
+      "types": [
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "bar",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "The DNVR Bar",
+      "address": "2239 E Colfax Ave, Denver, CO 80206, USA",
+      "phone": "(303) 551-2668",
+      "website": "http://www.dnvrbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7402661,
+        -104.96000869999999
+      ],
+      "notes": "Rating: 4.4/5 (619 reviews)",
+      "google_place_id": "ChIJ-x3lFPZ_bIcROx3FgVC9fHM",
+      "rating": 4.4,
+      "user_ratings_total": 619,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "FlyteCo Tower",
+      "address": "3120 Uinta St, Denver, CO 80238, USA",
+      "phone": "(720) 708-8833",
+      "website": "https://flytecotower.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7606718,
+        -104.89203599999999
+      ],
+      "notes": "Rating: 4.5/5 (1069 reviews)",
+      "google_place_id": "ChIJkeev7cF7bIcR6Egf3H2BTbc",
+      "rating": 4.5,
+      "user_ratings_total": 1069,
+      "types": [
+        "restaurant",
+        "video_arcade",
+        "bowling_alley",
+        "pub",
+        "bar",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Henry's Tavern",
+      "address": "500 16th St Mall Suite 184B, Denver, CO 80202, USA",
+      "phone": "(720) 399-8466",
+      "website": "https://henrystavern.com/location.php?c=denver",
+      "priority": "high",
+      "coordinates": [
+        39.7442771,
+        -104.99129479999999
+      ],
+      "notes": "Rating: 4.1/5 (3299 reviews)",
+      "google_place_id": "ChIJDzcNp9Z4bIcR9VUgh8z4uRM",
+      "rating": 4.1,
+      "user_ratings_total": 3299,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Stout Street Social",
+      "address": "1400 Stout St, Denver, CO 80202, USA",
+      "phone": "(720) 214-9100",
+      "website": "http://www.stoutstsocial.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7440941,
+        -104.9949255
+      ],
+      "notes": "Rating: 4.3/5 (3239 reviews)",
+      "google_place_id": "ChIJE2oNutF4bIcRNZEeHwOJCxo",
+      "rating": 4.3,
+      "user_ratings_total": 3239,
+      "types": [
+        "american_restaurant",
+        "pub",
+        "sushi_restaurant",
+        "bar",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Candlelight Tavern",
+      "address": "383 S Pearl St, Denver, CO 80209, USA",
+      "phone": "(303) 778-9530",
+      "website": "http://candlelighttavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.709632,
+        -104.98063479999999
+      ],
+      "notes": "Rating: 4.5/5 (876 reviews)",
+      "google_place_id": "ChIJTW6oReN-bIcRm4M6YDz5bGo",
+      "rating": 4.5,
+      "user_ratings_total": 876,
+      "types": [
+        "bar",
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "pub",
+        "night_club",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Dierks Bentley's Whiskey Row Denver",
+      "address": "1946 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 515-7082",
+      "website": "https://dierkswhiskeyrow.com/denver-co/vip-bottle-service/?utm_source=GMB&utm_medium=local&utm_campaign=denver",
+      "priority": "medium",
+      "coordinates": [
+        39.7532393,
+        -104.9936434
+      ],
+      "notes": "Rating: 3.7/5 (1443 reviews)",
+      "google_place_id": "ChIJP5_6s0l5bIcRcsD6KY0rlZw",
+      "rating": 3.7,
+      "user_ratings_total": 1443,
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "bar_and_grill",
+        "night_club",
+        "bar",
+        "event_venue",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Wally's Wisconsin Tavern",
+      "address": "1417 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 800-2652",
+      "website": "http://wallyswisconsin.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7484302,
+        -105.00050569999999
+      ],
+      "notes": "Rating: 4.3/5 (831 reviews)",
+      "google_place_id": "ChIJ_6wqpsV4bIcRZHrcTdlpVBk",
+      "rating": 4.3,
+      "user_ratings_total": 831,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Colorado Campfire",
+      "address": "400 E 19th Ave, Denver, CO 80203, USA",
+      "phone": "(720) 612-4604",
+      "website": "https://www.campfiredenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7458984,
+        -104.98198520000001
+      ],
+      "notes": "Rating: 4.4/5 (1267 reviews)",
+      "google_place_id": "ChIJgzygBCl5bIcRMMMFtJzroBw",
+      "rating": 4.4,
+      "user_ratings_total": 1267,
+      "types": [
+        "american_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Highland Tavern",
+      "address": "3400 Navajo St, Denver, CO 80211, USA",
+      "phone": "(303) 433-1990",
+      "website": "http://www.highlandtavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7645954,
+        -105.00393389999999
+      ],
+      "notes": "Rating: 4.6/5 (1710 reviews)",
+      "google_place_id": "ChIJq9D3xO14bIcR1yI2q5CCwjg",
+      "rating": 4.6,
+      "user_ratings_total": 1710,
+      "types": [
+        "bar",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "bar_and_grill",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Hayter's & Co.",
+      "address": "1920 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 513-3095",
+      "website": "http://www.haytersandco.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7535861,
+        -104.9949948
+      ],
+      "notes": "Rating: 4/5 (653 reviews)",
+      "google_place_id": "ChIJMzV_8tx4bIcRfDkgXEBqgw8",
+      "rating": 4,
+      "user_ratings_total": 653,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "The Celtic on Market",
+      "address": "1400 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 484-1066",
+      "website": "http://celticonmarket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7479417,
+        -105.0003833
+      ],
+      "notes": "Rating: 4.3/5 (1134 reviews)",
+      "google_place_id": "ChIJe51joMV4bIcRywyH7LITQOI",
+      "rating": 4.3,
+      "user_ratings_total": 1134,
+      "types": [
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Swanky's Vittles and Libations",
+      "address": "1938 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 483-9699",
+      "website": "http://swankys.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7537667,
+        -104.9946583
+      ],
+      "notes": "Rating: 4.5/5 (617 reviews)",
+      "google_place_id": "ChIJJz7l9Nx4bIcRrfm4mBbp0cI",
+      "rating": 4.5,
+      "user_ratings_total": 617,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Icehouse Tavern",
+      "address": "1801 Wynkoop St # 150, Denver, CO 80202, USA",
+      "phone": "(303) 292-3775",
+      "website": "http://www.icehouselodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754346,
+        -104.99795309999999
+      ],
+      "notes": "Rating: 4.2/5 (661 reviews)",
+      "google_place_id": "ChIJdz1WH8N4bIcRuZs3WdUQUjA",
+      "rating": 4.2,
+      "user_ratings_total": 661,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Thirsty Lion",
+      "address": "1605 Wynkoop St, Denver, CO 80202, USA",
+      "phone": "(303) 623-0316",
+      "website": "https://www.thirstylionrestaurant.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7522289,
+        -105.0009956
+      ],
+      "notes": "Rating: 4.4/5 (4260 reviews)",
+      "google_place_id": "ChIJC1GYhcN4bIcRVccmHDESBIE",
+      "rating": 4.4,
+      "user_ratings_total": 4260,
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "bar",
+        "american_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Tony Tenderonis",
+      "address": "1937 Market St, Denver, CO 80202, USA",
+      "phone": "(720) 542-8495",
+      "website": "http://www.tonytenderonis.com/",
+      "priority": "high",
+      "coordinates": [
+        39.753398,
+        -104.99426
+      ],
+      "notes": "Rating: 4.8/5 (196 reviews)",
+      "google_place_id": "ChIJmdC-4bJ5bIcRPTQTrtp18xw",
+      "rating": 4.8,
+      "user_ratings_total": 196,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "One Shot Back",
+      "address": "2134 Curtis Street Ste 101, Denver, CO 80205, USA",
+      "phone": "(720) 524-6353",
+      "website": "http://oneshotback.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7520974,
+        -104.9879625
+      ],
+      "notes": "Rating: 4.9/5 (195 reviews)",
+      "google_place_id": "ChIJx1lh6u95bIcRjInlA9CBpg4",
+      "rating": 4.9,
+      "user_ratings_total": 195,
+      "types": [
+        "golf_course",
+        "athletic_field",
+        "sports_complex",
+        "sports_activity_location",
+        "bar",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Brooklyn's At Ball Arena",
+      "address": "901 Auraria Pkwy, Denver, CO 80204, USA",
+      "phone": "(303) 607-0002",
+      "website": "https://brooklynsballarena.com/",
+      "priority": "medium",
+      "coordinates": [
+        39.7470381,
+        -105.0076126
+      ],
+      "notes": "Rating: 3.9/5 (1436 reviews)",
+      "google_place_id": "ChIJsRODlcd4bIcRg1OK-N72S6w",
+      "rating": 3.9,
+      "user_ratings_total": 1436,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "RiNo Beer Garden",
+      "address": "3800 Walnut St, Denver, CO 80205, USA",
+      "phone": "(303) 295-3800",
+      "website": "http://rinobeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.770147,
+        -104.971323
+      ],
+      "notes": "Rating: 4.4/5 (1086 reviews)",
+      "google_place_id": "ChIJqR4RLBB5bIcRPt2a0tE5Bo4",
+      "rating": 4.4,
+      "user_ratings_total": 1086,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Recess Beer Garden",
+      "address": "2715 17th St #103, Denver, CO 80211, USA",
+      "phone": "(720) 638-0020",
+      "website": "https://www.recessbeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.76157,
+        -105.0104605
+      ],
+      "notes": "Rating: 4.4/5 (1845 reviews)",
+      "google_place_id": "ChIJ_8-mapN4bIcReXBvTCe4pAM",
+      "rating": 4.4,
+      "user_ratings_total": 1845,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Will Call",
+      "address": "3043 Brighton Blvd, Denver, CO 80216, USA",
+      "phone": "(720) 484-6428",
+      "website": "http://www.willcalldenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.765655599999995,
+        -104.9854333
+      ],
+      "notes": "Rating: 4.4/5 (499 reviews)",
+      "google_place_id": "ChIJkZ75mx15bIcRzHW3z5iz6Bc",
+      "rating": 4.4,
+      "user_ratings_total": 499,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Pub on Penn",
+      "address": "1278 Pennsylvania St, Denver, CO 80203, USA",
+      "phone": "(303) 861-8638",
+      "website": "http://www.pub-on-penn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7367753,
+        -104.98082699999999
+      ],
+      "notes": "Rating: 4.1/5 (834 reviews)",
+      "google_place_id": "ChIJ5e74itR-bIcRBymHHQRL9jE",
+      "rating": 4.1,
+      "user_ratings_total": 834,
+      "types": [
+        "bar",
+        "pub",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Spot Bar & Grill",
+      "address": "98 S Pennsylvania St, Denver, CO 80209, USA",
+      "phone": "(303) 733-1299",
+      "website": "http://www.spotbarandgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.714850999999996,
+        -104.981259
+      ],
+      "notes": "Rating: 4.3/5 (424 reviews)",
+      "google_place_id": "ChIJTb6-a-F-bIcRoHz3AGNP7PM",
+      "rating": 4.3,
+      "user_ratings_total": 424,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Campus Lounge",
+      "address": "701 S University Blvd, Denver, CO 80209, USA",
+      "phone": "(720) 379-5671",
+      "website": "https://www.campusdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.703747,
+        -104.95968099999999
+      ],
+      "notes": "Rating: 4.5/5 (567 reviews)",
+      "google_place_id": "ChIJo6GUYIp-bIcRyf5yaG459Q8",
+      "rating": 4.5,
+      "user_ratings_total": 567,
+      "types": [
+        "bar_and_grill",
+        "night_club",
+        "american_restaurant",
+        "event_venue",
+        "sports_complex",
+        "sports_activity_location",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Chopper's Sports Grill",
+      "address": "80 S Madison St, Denver, CO 80209, USA",
+      "phone": "(303) 399-4448",
+      "website": "https://chopperssportsgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7149292,
+        -104.94588569999999
+      ],
+      "notes": "Rating: 4/5 (728 reviews)",
+      "google_place_id": "ChIJQeU1a5t-bIcR_Jv53c3JZ9s",
+      "rating": 4,
+      "user_ratings_total": 728,
+      "types": [
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Highland Tap & Burger",
+      "address": "2219 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 287-4493",
+      "website": "https://www.tapandburger.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762284699999995,
+        -105.0133257
+      ],
+      "notes": "Rating: 4.2/5 (2004 reviews)",
+      "google_place_id": "ChIJ7bj3tZN4bIcRwAQ9GQZpKgU",
+      "rating": 4.2,
+      "user_ratings_total": 2004,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Three Dogs Tavern",
+      "address": "3390 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 854-1277",
+      "website": "http://threedogstavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762010599999996,
+        -105.03205349999999
+      ],
+      "notes": "Rating: 4.2/5 (591 reviews)",
+      "google_place_id": "ChIJEUNYV514bIcRGSwD5G1F964",
+      "rating": 4.2,
+      "user_ratings_total": 591,
+      "types": [
+        "restaurant",
+        "pub",
+        "american_restaurant",
+        "bar",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Federal Bar and Grill",
+      "address": "2544 Federal Blvd, Denver, CO 80211, USA",
+      "phone": "(303) 728-9479",
+      "website": "https://www.thefedbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7545092,
+        -105.0250102
+      ],
+      "notes": "Rating: 4.6/5 (1201 reviews)",
+      "google_place_id": "ChIJye0NlZh4bIcROyIMFikvpLA",
+      "rating": 4.6,
+      "user_ratings_total": 1201,
+      "types": [
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 66,
+      "name": "The Monkey Barrel",
+      "address": "4401 Tejon St, Denver, CO 80211, USA",
+      "phone": "(720) 638-3655",
+      "website": "http://www.monkeybarrelbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7767994,
+        -105.01168729999999
+      ],
+      "notes": "Rating: 4.2/5 (1024 reviews)",
+      "google_place_id": "ChIJj-VCSWB4bIcRs0bF4hU8CwQ",
+      "rating": 4.2,
+      "user_ratings_total": 1024,
+      "types": [
+        "restaurant",
+        "event_venue",
+        "bar",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Forest Room 5",
+      "address": "2532 15th St, Denver, CO 80211, USA",
+      "phone": "(303) 433-7001",
+      "website": null,
+      "priority": "high",
+      "coordinates": [
+        39.7577912,
+        -105.0112783
+      ],
+      "notes": "Rating: 4.2/5 (1681 reviews)",
+      "google_place_id": "ChIJ8WhM_ZR4bIcRdta-Gv-W0uU",
+      "rating": 4.2,
+      "user_ratings_total": 1681,
+      "types": [
+        "art_gallery",
+        "night_club",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Occidental",
+      "address": "1950 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 291-0083",
+      "website": "http://occidentalbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.761938799999996,
+        -105.0109184
+      ],
+      "notes": "Rating: 4.2/5 (488 reviews)",
+      "google_place_id": "ChIJ_d1LEZN4bIcRRma0hYjTF8E",
+      "rating": 4.2,
+      "user_ratings_total": 488,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "My Brother's Bar",
+      "address": "2376 15th St, Denver, CO 80202, USA",
+      "phone": "(303) 455-9991",
+      "website": "http://www.mybrothersbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7562205,
+        -105.0093141
+      ],
+      "notes": "Rating: 4.5/5 (2836 reviews)",
+      "google_place_id": "ChIJh1Z5TpV4bIcRABuUrCOahzo",
+      "rating": 4.5,
+      "user_ratings_total": 2836,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Sports Lounge Off Broadway",
+      "address": "44 W Centennial Blvd, Highlands Ranch, CO 80129, USA",
+      "phone": "(303) 683-0022",
+      "website": "https://www.sportsloungebar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5619106,
+        -104.98825869999999
+      ],
+      "notes": "Rating: 4.1/5 (534 reviews)",
+      "google_place_id": "ChIJ389zeTOCbIcREgwlcx74mg4",
+      "rating": 4.1,
+      "user_ratings_total": 534,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Fire On The Mountain",
+      "address": "3801 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(303) 480-9464",
+      "website": "https://www.fotmdenver.com/location/highlands/",
+      "priority": "high",
+      "coordinates": [
+        39.762271299999995,
+        -105.03722599999999
+      ],
+      "notes": "Rating: 4.5/5 (3921 reviews)",
+      "google_place_id": "ChIJtxUisXyHa4cRfRpZCKJMorM",
+      "rating": 4.5,
+      "user_ratings_total": 3921,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Berkeley Inn",
+      "address": "3834 Tennyson St, Denver, CO 80212, USA",
+      "phone": "(303) 477-1834",
+      "website": "https://www.theberkeleyinn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7700544,
+        -105.04390339999999
+      ],
+      "notes": "Rating: 4.3/5 (435 reviews)",
+      "google_place_id": "ChIJ52EGHHiHa4cRjeuTqpl-LjU",
+      "rating": 4.3,
+      "user_ratings_total": 435,
+      "types": [
+        "bar",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Mountain Pass Sports Bar",
+      "address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+      "phone": "(720) 574-1470",
+      "website": "https://www.marriott.com/hotels/hotel-information/restaurant/dengr-gaylord-rockies-resort-and-convention-center/",
+      "priority": "high",
+      "coordinates": [
+        39.817222099999995,
+        -104.7523863
+      ],
+      "notes": "Rating: 4.8/5 (3430 reviews)",
+      "google_place_id": "ChIJ20h7k9ZnbIcRhq3bvWpCVMQ",
+      "rating": 4.8,
+      "user_ratings_total": 3430,
+      "types": [
+        "wine_bar",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "Legends of Aurora Sports Grill",
+      "address": "13690 E Iliff Ave, Aurora, CO 80014, USA",
+      "phone": "(303) 671-0560",
+      "website": "http://legendsofaurora.com/",
+      "priority": "high",
+      "coordinates": [
+        39.674323699999995,
+        -104.8321919
+      ],
+      "notes": "Rating: 4.4/5 (1887 reviews)",
+      "google_place_id": "ChIJMYEx6ByIbIcR2BVJD4fN-so",
+      "rating": 4.4,
+      "user_ratings_total": 1887,
+      "types": [
+        "pizza_restaurant",
+        "bar_and_grill",
+        "karaoke",
+        "night_club",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 75,
+      "name": "Bubba's 33",
+      "address": "2270 S Parker Rd, Aurora, CO 80231, USA",
+      "phone": "(303) 360-9933",
+      "website": "https://www.bubbas33.com/location/bubbas-33-auroraco/detail?utm_source=listing&utm_medium=search",
+      "priority": "high",
+      "coordinates": [
+        39.675855999999996,
+        -104.87101609999999
+      ],
+      "notes": "Rating: 4.4/5 (4125 reviews)",
+      "google_place_id": "ChIJRfxq_WB9bIcRH3bIC2dWC1Y",
+      "rating": 4.4,
+      "user_ratings_total": 4125,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 76,
+      "name": "Twin Peaks",
+      "address": "8840 E Arapahoe Rd, Centennial, CO 80112, USA",
+      "phone": "(303) 779-8946",
+      "website": "https://twinpeaksrestaurant.com/locations/arapahoe-co",
+      "priority": "high",
+      "coordinates": [
+        39.5942406,
+        -104.88642639999999
+      ],
+      "notes": "Rating: 4.6/5 (8671 reviews)",
+      "google_place_id": "ChIJby-StH6GbIcRQXA5a6U1oCI",
+      "rating": 4.6,
+      "user_ratings_total": 8671,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Stoney's Bar and Grill",
+      "address": "1111 Lincoln St, Denver, CO 80203, USA",
+      "phone": "(303) 830-6839",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-bar-and-grill",
+      "priority": "high",
+      "coordinates": [
+        39.7342314,
+        -104.986504
+      ],
+      "notes": "Rating: 4.4/5 (2496 reviews)",
+      "google_place_id": "ChIJfaIaDip_bIcRFzwCojaHsu8",
+      "rating": 4.4,
+      "user_ratings_total": 2496,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 78,
+      "name": "30/70 Sports Bar & Grill",
+      "address": "1885 W 120th Ave #1300, Westminster, CO 80234, USA",
+      "phone": "(303) 955-6818",
+      "website": "http://3070sportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.9157574,
+        -105.0100712
+      ],
+      "notes": "Rating: 4.2/5 (947 reviews)",
+      "google_place_id": "ChIJ__9vsOp1bIcRWJqMCh7YkVQ",
+      "rating": 4.2,
+      "user_ratings_total": 947,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 79,
+      "name": "The Sportsbook Bar and Grill DTC",
+      "address": "9660 E Arapahoe Rd, Greenwood Village, CO 80112, USA",
+      "phone": "(303) 799-1300",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5936167,
+        -104.877246
+      ],
+      "notes": "Rating: 4.4/5 (1526 reviews)",
+      "google_place_id": "ChIJVe3W6XaGbIcRI6FH28WxNTo",
+      "rating": 4.4,
+      "user_ratings_total": 1526,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Scooters Sports Bar & Grill",
+      "address": "13698 E Alameda Ave, Aurora, CO 80012, USA",
+      "phone": "(303) 366-0019",
+      "website": "http://www.scooterssportsbarandgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7099914,
+        -104.8287051
+      ],
+      "notes": "Rating: 4.3/5 (1365 reviews)",
+      "google_place_id": "ChIJn4D_gdtibIcRSXtZcNixfJ0",
+      "rating": 4.3,
+      "user_ratings_total": 1365,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "The Lazy Dog Sports Bar and Grill",
+      "address": "3100 Village Vista Dr, Erie, CO 80516, USA",
+      "phone": "(303) 664-5299",
+      "website": "http://thelazydog.com/",
+      "priority": "high",
+      "coordinates": [
+        40.0008888,
+        -105.0215454
+      ],
+      "notes": "Rating: 4.2/5 (1336 reviews)",
+      "google_place_id": "ChIJO6uzo5AKbIcRLYxUaG0ueDo",
+      "rating": 4.2,
+      "user_ratings_total": 1336,
+      "types": [
+        "barbecue_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Stoney's Uptown Joint",
+      "address": "1035 E 17th Ave, Denver, CO 80218, USA",
+      "phone": "(720) 485-5503",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-uptown-joint",
+      "priority": "high",
+      "coordinates": [
+        39.7434583,
+        -104.97370509999999
+      ],
+      "notes": "Rating: 4.5/5 (1046 reviews)",
+      "google_place_id": "ChIJ3ZKpdjJ5bIcR9SzF7keSe0Q",
+      "rating": 4.5,
+      "user_ratings_total": 1046,
+      "types": [
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "The 303 Sports Grill Lone Tree",
+      "address": "9228 Park Meadows Dr, Lone Tree, CO 80124, USA",
+      "phone": "(303) 284-4228",
+      "website": "https://303sportsgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5543797,
+        -104.88305410000001
+      ],
+      "notes": "Rating: 4.7/5 (96 reviews)",
+      "google_place_id": "ChIJn2ECH5uFbIcRYfT2fULB9io",
+      "rating": 4.7,
+      "user_ratings_total": 96,
+      "types": [
+        "restaurant",
+        "bar",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Noonan's Sports Bar & Grill",
+      "address": "13521 E Iliff Ave, Aurora, CO 80014, USA",
+      "phone": "(720) 246-0309",
+      "website": "http://noonanssportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6755871,
+        -104.83369669999999
+      ],
+      "notes": "Rating: 4.3/5 (1250 reviews)",
+      "google_place_id": "ChIJ4eRKzQKIbIcR_Zl_6SsC2fU",
+      "rating": 4.3,
+      "user_ratings_total": 1250,
+      "types": [
+        "american_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "In the Zone Sports Bar & Grill",
+      "address": "15600 W 44th Ave, Golden, CO 80403, USA",
+      "phone": "(303) 279-3888",
+      "website": "https://www.inthezonebar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.775461299999996,
+        -105.17559969999999
+      ],
+      "notes": "Rating: 4.1/5 (778 reviews)",
+      "google_place_id": "ChIJG8Cn4nSFa4cRnyzA6yiAQFM",
+      "rating": 4.1,
+      "user_ratings_total": 778,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 86,
+      "name": "Bout Time Pub & Grub",
+      "address": "3580 S Platte River Dr A, Sheridan, CO 80110, USA",
+      "phone": "(303) 761-1700",
+      "website": "http://boutime.xyz/",
+      "priority": "high",
+      "coordinates": [
+        39.651762999999995,
+        -105.00900399999999
+      ],
+      "notes": "Rating: 4.2/5 (930 reviews)",
+      "google_place_id": "ChIJJc5YpHWAbIcR3X9qj2pQqJ0",
+      "rating": 4.2,
+      "user_ratings_total": 930,
+      "types": [
+        "bar_and_grill",
+        "pub",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 87,
+      "name": "Ugly Dog Sports Cafe",
+      "address": "1345 Cortez St, Denver, CO 80221, USA",
+      "phone": "(303) 428-3600",
+      "website": "http://www.uglydogsportscafe.com/",
+      "priority": "high",
+      "coordinates": [
+        39.8306353,
+        -105.00333979999999
+      ],
+      "notes": "Rating: 4.2/5 (794 reviews)",
+      "google_place_id": "ChIJ_6JM4JN3bIcRD2DsI-75rXc",
+      "rating": 4.2,
+      "user_ratings_total": 794,
+      "types": [
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "The Sportsbook Bar & Grill Highlands Ranch",
+      "address": "52 Springer Dr, Highlands Ranch, CO 80129, USA",
+      "phone": "(720) 762-5896",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.559188000000006,
+        -104.9883576
+      ],
+      "notes": "Rating: 4.4/5 (526 reviews)",
+      "google_place_id": "ChIJT2yuVieDbIcRwWLl82DQkoU",
+      "rating": 4.4,
+      "user_ratings_total": 526,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "The Point Bar & Grill",
+      "address": "4050 E 100th Ave, Thornton, CO 80229, USA",
+      "phone": "(303) 452-9353",
+      "website": "https://www.thepoint.bar/",
+      "priority": "high",
+      "coordinates": [
+        39.8770798,
+        -104.9393691
+      ],
+      "notes": "Rating: 4.2/5 (563 reviews)",
+      "google_place_id": "ChIJw8C6I812bIcR0E8Vhy2jiVE",
+      "rating": 4.2,
+      "user_ratings_total": 563,
+      "types": [
+        "mexican_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "The Hound",
+      "address": "3575 S Yosemite St, Denver, CO 80237, USA",
+      "phone": "(303) 694-0454",
+      "website": "http://thehoundpub.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6511947,
+        -104.88571209999999
+      ],
+      "notes": "Rating: 4.4/5 (662 reviews)",
+      "google_place_id": "ChIJRV67naKHbIcRNaCuzpdeiyY",
+      "rating": 4.4,
+      "user_ratings_total": 662,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Tom's Watch Bar - Coors Field",
+      "address": "1601 19th St Unit 100, Denver, CO 80202, USA",
+      "phone": "(303) 872-7557",
+      "website": "https://tomswatchbar.com/denver-coors-field/",
+      "priority": "high",
+      "coordinates": [
+        39.7544854,
+        -104.9967483
+      ],
+      "notes": "Rating: 4.8/5 (6646 reviews)",
+      "google_place_id": "ChIJedEujDV5bIcRB1SGOdPEoqY",
+      "rating": 4.8,
+      "user_ratings_total": 6646,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Sports Station Bar and Grill",
+      "address": "850 Dayton St, Aurora, CO 80010, USA",
+      "phone": "(303) 343-2950",
+      "website": null,
+      "priority": "high",
+      "coordinates": [
+        39.7300865,
+        -104.8749115
+      ],
+      "notes": "Rating: 4.1/5 (289 reviews)",
+      "google_place_id": "ChIJ4RlJfOx8bIcRfRRx-Ew7iuY",
+      "rating": 4.1,
+      "user_ratings_total": 289,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 93,
+      "name": "The 99ers Sports Bar",
+      "address": "909 E Colfax Ave, Denver, CO 80218, USA",
+      "phone": "(720) 573-9581",
+      "website": "http://www.the99erssportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7401907,
+        -104.9756448
+      ],
+      "notes": "Rating: 4.9/5 (86 reviews)",
+      "google_place_id": "ChIJkzzPA6x5bIcRtAWA-saSl0s",
+      "rating": 4.9,
+      "user_ratings_total": 86,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 94,
+      "name": "Jackson's LODO",
+      "address": "1520 20th St, Denver, CO 80202, USA",
+      "phone": "(303) 298-7625",
+      "website": "https://www.jacksonslodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754511699999995,
+        -104.9950794
+      ],
+      "notes": "Rating: 4.2/5 (1724 reviews)",
+      "google_place_id": "ChIJtdZf_Nx4bIcRyw74Mfs3USA",
+      "rating": 4.2,
+      "user_ratings_total": 1724,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 95,
+      "name": "Society Sports and Spirits",
+      "address": "1434 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 517-7303",
+      "website": "http://www.societydenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.749086299999995,
+        -105.0008233
+      ],
+      "notes": "Rating: 4.6/5 (1050 reviews)",
+      "google_place_id": "ChIJz8T2UsR4bIcRSmwEIMluO2s",
+      "rating": 4.6,
+      "user_ratings_total": 1050,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Viewhouse Ballpark",
+      "address": "2015 Market St, Denver, CO 80205, USA",
+      "phone": "(720) 878-2015",
+      "website": "https://www.viewhouse.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7540756,
+        -104.99330979999999
+      ],
+      "notes": "Rating: 4.4/5 (10320 reviews)",
+      "google_place_id": "ChIJ8xSPRtx4bIcRjRU0wgaF2gE",
+      "rating": 4.4,
+      "user_ratings_total": 10320,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Yard House",
+      "address": "1555 Court Pl, Denver, CO 80202, USA",
+      "phone": "(303) 572-9273",
+      "website": "https://www.yardhouse.com/locations/co/denver/denver-sheraton-downtown/8329?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:denver-co-8329_pl:locurl_rd:1027",
+      "priority": "high",
+      "coordinates": [
+        39.7428271,
+        -104.98958809999999
+      ],
+      "notes": "Rating: 4.4/5 (6193 reviews)",
+      "google_place_id": "ChIJrXKvMdR4bIcR5EK3EkEjxwo",
+      "rating": 4.4,
+      "user_ratings_total": 6193,
+      "types": [
+        "bar_and_grill",
+        "vegetarian_restaurant",
+        "meal_takeaway",
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 98,
+      "name": "The Fainting Goat Pub",
+      "address": "846 Broadway, Denver, CO 80203, USA",
+      "phone": "(855) 681-7817",
+      "website": "http://thefaintinggoatdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.729968,
+        -104.987174
+      ],
+      "notes": "Rating: 4.3/5 (910 reviews)",
+      "google_place_id": "ChIJQWcQOCh_bIcRCQyVNFvTGZo",
+      "rating": 4.3,
+      "user_ratings_total": 910,
+      "types": [
+        "bar_and_grill",
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Colorado Campfire",
+      "address": "400 E 19th Ave, Denver, CO 80203, USA",
+      "phone": "(720) 612-4604",
+      "website": "https://www.campfiredenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7458984,
+        -104.98198520000001
+      ],
+      "notes": "Rating: 4.4/5 (1267 reviews)",
+      "google_place_id": "ChIJgzygBCl5bIcRMMMFtJzroBw",
+      "rating": 4.4,
+      "user_ratings_total": 1267,
+      "types": [
+        "american_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 100,
+      "name": "Candlelight Tavern",
+      "address": "383 S Pearl St, Denver, CO 80209, USA",
+      "phone": "(303) 778-9530",
+      "website": "http://candlelighttavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.709632,
+        -104.98063479999999
+      ],
+      "notes": "Rating: 4.5/5 (876 reviews)",
+      "google_place_id": "ChIJTW6oReN-bIcRm4M6YDz5bGo",
+      "rating": 4.5,
+      "user_ratings_total": 876,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "night_club",
+        "pub",
+        "sports_complex",
+        "sports_activity_location",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 101,
+      "name": "FlyteCo Tower",
+      "address": "3120 Uinta St, Denver, CO 80238, USA",
+      "phone": "(720) 708-8833",
+      "website": "https://flytecotower.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7606718,
+        -104.89203599999999
+      ],
+      "notes": "Rating: 4.5/5 (1069 reviews)",
+      "google_place_id": "ChIJkeev7cF7bIcR6Egf3H2BTbc",
+      "rating": 4.5,
+      "user_ratings_total": 1069,
+      "types": [
+        "restaurant",
+        "bowling_alley",
+        "pub",
+        "video_arcade",
+        "sports_complex",
+        "sports_activity_location",
+        "bar",
+        "food",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Chopper's Sports Grill",
+      "address": "80 S Madison St, Denver, CO 80209, USA",
+      "phone": "(303) 399-4448",
+      "website": "https://chopperssportsgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7149292,
+        -104.94588569999999
+      ],
+      "notes": "Rating: 4/5 (728 reviews)",
+      "google_place_id": "ChIJQeU1a5t-bIcR_Jv53c3JZ9s",
+      "rating": 4,
+      "user_ratings_total": 728,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Highland Tavern",
+      "address": "3400 Navajo St, Denver, CO 80211, USA",
+      "phone": "(303) 433-1990",
+      "website": "http://www.highlandtavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7645954,
+        -105.00393389999999
+      ],
+      "notes": "Rating: 4.6/5 (1710 reviews)",
+      "google_place_id": "ChIJq9D3xO14bIcR1yI2q5CCwjg",
+      "rating": 4.6,
+      "user_ratings_total": 1710,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "The Cherry Cricket",
+      "address": "2641 E 2nd Ave, Denver, CO 80206, USA",
+      "phone": "(303) 322-7666",
+      "website": "https://cherrycricket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.719586299999996,
+        -104.9563501
+      ],
+      "notes": "Rating: 4.5/5 (6345 reviews)",
+      "google_place_id": "ChIJIzsCgJZ-bIcRJ8wt6D2vSoQ",
+      "rating": 4.5,
+      "user_ratings_total": 6345,
+      "types": [
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Origins Sports Bar & Grill",
+      "address": "266 S Downing St Unit B, Denver, CO 80209, USA",
+      "phone": "(303) 635-6691",
+      "website": "https://www.originsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7117492,
+        -104.9729299
+      ],
+      "notes": "Rating: 4.4/5 (70 reviews)",
+      "google_place_id": "ChIJDajH0jl_bIcRMCz9sFLYXps",
+      "rating": 4.4,
+      "user_ratings_total": 70,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 106,
+      "name": "The DNVR Bar",
+      "address": "2239 E Colfax Ave, Denver, CO 80206, USA",
+      "phone": "(303) 551-2668",
+      "website": "http://www.dnvrbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7402661,
+        -104.96000869999999
+      ],
+      "notes": "Rating: 4.4/5 (619 reviews)",
+      "google_place_id": "ChIJ-x3lFPZ_bIcROx3FgVC9fHM",
+      "rating": 4.4,
+      "user_ratings_total": 619,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Henry's Tavern",
+      "address": "500 16th St Mall Suite 184B, Denver, CO 80202, USA",
+      "phone": "(720) 399-8466",
+      "website": "https://henrystavern.com/location.php?c=denver",
+      "priority": "high",
+      "coordinates": [
+        39.7442771,
+        -104.99129479999999
+      ],
+      "notes": "Rating: 4.1/5 (3299 reviews)",
+      "google_place_id": "ChIJDzcNp9Z4bIcR9VUgh8z4uRM",
+      "rating": 4.1,
+      "user_ratings_total": 3299,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Stout Street Social",
+      "address": "1400 Stout St, Denver, CO 80202, USA",
+      "phone": "(720) 214-9100",
+      "website": "http://www.stoutstsocial.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7440941,
+        -104.9949255
+      ],
+      "notes": "Rating: 4.3/5 (3239 reviews)",
+      "google_place_id": "ChIJE2oNutF4bIcRNZEeHwOJCxo",
+      "rating": 4.3,
+      "user_ratings_total": 3239,
+      "types": [
+        "american_restaurant",
+        "sushi_restaurant",
+        "pub",
+        "bar",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Dierks Bentley's Whiskey Row Denver",
+      "address": "1946 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 515-7082",
+      "website": "https://dierkswhiskeyrow.com/denver-co/vip-bottle-service/?utm_source=GMB&utm_medium=local&utm_campaign=denver",
+      "priority": "medium",
+      "coordinates": [
+        39.7532393,
+        -104.9936434
+      ],
+      "notes": "Rating: 3.7/5 (1443 reviews)",
+      "google_place_id": "ChIJP5_6s0l5bIcRcsD6KY0rlZw",
+      "rating": 3.7,
+      "user_ratings_total": 1443,
+      "types": [
+        "restaurant",
+        "bar_and_grill",
+        "brunch_restaurant",
+        "night_club",
+        "event_venue",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Wally's Wisconsin Tavern",
+      "address": "1417 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 800-2652",
+      "website": "http://wallyswisconsin.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7484302,
+        -105.00050569999999
+      ],
+      "notes": "Rating: 4.3/5 (831 reviews)",
+      "google_place_id": "ChIJ_6wqpsV4bIcRZHrcTdlpVBk",
+      "rating": 4.3,
+      "user_ratings_total": 831,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Hayter's & Co.",
+      "address": "1920 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 513-3095",
+      "website": "http://www.haytersandco.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7535861,
+        -104.9949948
+      ],
+      "notes": "Rating: 4/5 (653 reviews)",
+      "google_place_id": "ChIJMzV_8tx4bIcRfDkgXEBqgw8",
+      "rating": 4,
+      "user_ratings_total": 653,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 112,
+      "name": "The Celtic on Market",
+      "address": "1400 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 484-1066",
+      "website": "http://celticonmarket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7479417,
+        -105.0003833
+      ],
+      "notes": "Rating: 4.3/5 (1134 reviews)",
+      "google_place_id": "ChIJe51joMV4bIcRywyH7LITQOI",
+      "rating": 4.3,
+      "user_ratings_total": 1134,
+      "types": [
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Swanky's Vittles and Libations",
+      "address": "1938 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 483-9699",
+      "website": "http://swankys.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7537667,
+        -104.9946583
+      ],
+      "notes": "Rating: 4.5/5 (617 reviews)",
+      "google_place_id": "ChIJJz7l9Nx4bIcRrfm4mBbp0cI",
+      "rating": 4.5,
+      "user_ratings_total": 617,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Thirsty Lion",
+      "address": "1605 Wynkoop St, Denver, CO 80202, USA",
+      "phone": "(303) 623-0316",
+      "website": "https://www.thirstylionrestaurant.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7522289,
+        -105.0009956
+      ],
+      "notes": "Rating: 4.4/5 (4260 reviews)",
+      "google_place_id": "ChIJC1GYhcN4bIcRVccmHDESBIE",
+      "rating": 4.4,
+      "user_ratings_total": 4260,
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "american_restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Icehouse Tavern",
+      "address": "1801 Wynkoop St # 150, Denver, CO 80202, USA",
+      "phone": "(303) 292-3775",
+      "website": "http://www.icehouselodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754346,
+        -104.99795309999999
+      ],
+      "notes": "Rating: 4.2/5 (661 reviews)",
+      "google_place_id": "ChIJdz1WH8N4bIcRuZs3WdUQUjA",
+      "rating": 4.2,
+      "user_ratings_total": 661,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Tony Tenderonis",
+      "address": "1937 Market St, Denver, CO 80202, USA",
+      "phone": "(720) 542-8495",
+      "website": "http://www.tonytenderonis.com/",
+      "priority": "high",
+      "coordinates": [
+        39.753398,
+        -104.99426
+      ],
+      "notes": "Rating: 4.8/5 (196 reviews)",
+      "google_place_id": "ChIJmdC-4bJ5bIcRPTQTrtp18xw",
+      "rating": 4.8,
+      "user_ratings_total": 196,
+      "types": [
+        "restaurant",
+        "bar",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 117,
+      "name": "One Shot Back",
+      "address": "2134 Curtis Street Ste 101, Denver, CO 80205, USA",
+      "phone": "(720) 524-6353",
+      "website": "http://oneshotback.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7520974,
+        -104.9879625
+      ],
+      "notes": "Rating: 4.9/5 (195 reviews)",
+      "google_place_id": "ChIJx1lh6u95bIcRjInlA9CBpg4",
+      "rating": 4.9,
+      "user_ratings_total": 195,
+      "types": [
+        "golf_course",
+        "athletic_field",
+        "event_venue",
+        "sports_complex",
+        "sports_activity_location",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 118,
+      "name": "Brooklyn's At Ball Arena",
+      "address": "901 Auraria Pkwy, Denver, CO 80204, USA",
+      "phone": "(303) 607-0002",
+      "website": "https://brooklynsballarena.com/",
+      "priority": "medium",
+      "coordinates": [
+        39.7470381,
+        -105.0076126
+      ],
+      "notes": "Rating: 3.9/5 (1436 reviews)",
+      "google_place_id": "ChIJsRODlcd4bIcRg1OK-N72S6w",
+      "rating": 3.9,
+      "user_ratings_total": 1436,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 119,
+      "name": "RiNo Beer Garden",
+      "address": "3800 Walnut St, Denver, CO 80205, USA",
+      "phone": "(303) 295-3800",
+      "website": "http://rinobeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.770147,
+        -104.971323
+      ],
+      "notes": "Rating: 4.4/5 (1086 reviews)",
+      "google_place_id": "ChIJqR4RLBB5bIcRPt2a0tE5Bo4",
+      "rating": 4.4,
+      "user_ratings_total": 1086,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Will Call",
+      "address": "3043 Brighton Blvd, Denver, CO 80216, USA",
+      "phone": "(720) 484-6428",
+      "website": "http://www.willcalldenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.765655599999995,
+        -104.9854333
+      ],
+      "notes": "Rating: 4.4/5 (499 reviews)",
+      "google_place_id": "ChIJkZ75mx15bIcRzHW3z5iz6Bc",
+      "rating": 4.4,
+      "user_ratings_total": 499,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Number Thirty Eight",
+      "address": "3560 Chestnut Pl, Denver, CO 80216, USA",
+      "phone": "(303) 493-6651",
+      "website": "http://nmbr38.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7724082,
+        -104.97940109999999
+      ],
+      "notes": "Rating: 4.3/5 (1070 reviews)",
+      "google_place_id": "ChIJq6pqfAR5bIcRTeUWs5sBtt4",
+      "rating": 4.3,
+      "user_ratings_total": 1070,
+      "types": [
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "The British Bulldog",
+      "address": "2052 Stout St, Denver, CO 80205, USA",
+      "phone": "(303) 295-7974",
+      "website": "https://www.britishbulldogdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7501791,
+        -104.9871033
+      ],
+      "notes": "Rating: 4.5/5 (1135 reviews)",
+      "google_place_id": "ChIJ_ywSXdh4bIcRwStJfqebByQ",
+      "rating": 4.5,
+      "user_ratings_total": 1135,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 123,
+      "name": "The Horseshoe Lounge",
+      "address": "414 E 20th Ave, Denver, CO 80205, USA",
+      "phone": "(303) 832-1180",
+      "website": "http://www.thehorseshoelounge.com/",
+      "priority": "high",
+      "coordinates": [
+        39.74745,
+        -104.9818801
+      ],
+      "notes": "Rating: 4.5/5 (732 reviews)",
+      "google_place_id": "ChIJX0Pw8ih5bIcRaERXtSbl8hs",
+      "rating": 4.5,
+      "user_ratings_total": 732,
+      "types": [
+        "night_club",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 124,
+      "name": "Federales Tacos & Tequila - RiNo, Denver",
+      "address": "2901 Larimer St, Denver, CO 80205, USA",
+      "phone": "(303) 317-6262",
+      "website": "https://www.federalesdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7615853,
+        -104.9816542
+      ],
+      "notes": "Rating: 4.6/5 (2253 reviews)",
+      "google_place_id": "ChIJz_QWYr15bIcRKANnIUWLePc",
+      "rating": 4.6,
+      "user_ratings_total": 2253,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Recess Beer Garden",
+      "address": "2715 17th St #103, Denver, CO 80211, USA",
+      "phone": "(720) 638-0020",
+      "website": "https://www.recessbeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.76157,
+        -105.0104605
+      ],
+      "notes": "Rating: 4.4/5 (1845 reviews)",
+      "google_place_id": "ChIJ_8-mapN4bIcReXBvTCe4pAM",
+      "rating": 4.4,
+      "user_ratings_total": 1845,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 126,
+      "name": "Pub on Penn",
+      "address": "1278 Pennsylvania St, Denver, CO 80203, USA",
+      "phone": "(303) 861-8638",
+      "website": "http://www.pub-on-penn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7367753,
+        -104.98082699999999
+      ],
+      "notes": "Rating: 4.1/5 (834 reviews)",
+      "google_place_id": "ChIJ5e74itR-bIcRBymHHQRL9jE",
+      "rating": 4.1,
+      "user_ratings_total": 834,
+      "types": [
+        "bar",
+        "pub",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Campus Lounge",
+      "address": "701 S University Blvd, Denver, CO 80209, USA",
+      "phone": "(720) 379-5671",
+      "website": "https://www.campusdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.703747,
+        -104.95968099999999
+      ],
+      "notes": "Rating: 4.5/5 (567 reviews)",
+      "google_place_id": "ChIJo6GUYIp-bIcRyf5yaG459Q8",
+      "rating": 4.5,
+      "user_ratings_total": 567,
+      "types": [
+        "bar_and_grill",
+        "night_club",
+        "bar",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Spot Bar & Grill",
+      "address": "98 S Pennsylvania St, Denver, CO 80209, USA",
+      "phone": "(303) 733-1299",
+      "website": "http://www.spotbarandgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.714850999999996,
+        -104.981259
+      ],
+      "notes": "Rating: 4.3/5 (424 reviews)",
+      "google_place_id": "ChIJTb6-a-F-bIcRoHz3AGNP7PM",
+      "rating": 4.3,
+      "user_ratings_total": 424,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 129,
+      "name": "Kentucky Inn",
+      "address": "890 S Pearl St, Denver, CO 80209, USA",
+      "phone": "(303) 778-9600",
+      "website": "https://kentuckyinndenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.700441999999995,
+        -104.980139
+      ],
+      "notes": "Rating: 4.4/5 (567 reviews)",
+      "google_place_id": "ChIJa1TfM_9-bIcRvf4DyKvRccI",
+      "rating": 4.4,
+      "user_ratings_total": 567,
+      "types": [
+        "bar_and_grill",
+        "pub",
+        "meal_takeaway",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 130,
+      "name": "Highland Tap & Burger",
+      "address": "2219 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 287-4493",
+      "website": "https://www.tapandburger.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762284699999995,
+        -105.0133257
+      ],
+      "notes": "Rating: 4.2/5 (2004 reviews)",
+      "google_place_id": "ChIJ7bj3tZN4bIcRwAQ9GQZpKgU",
+      "rating": 4.2,
+      "user_ratings_total": 2004,
+      "types": [
+        "hamburger_restaurant",
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 131,
+      "name": "Federal Bar and Grill",
+      "address": "2544 Federal Blvd, Denver, CO 80211, USA",
+      "phone": "(303) 728-9479",
+      "website": "https://www.thefedbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7545092,
+        -105.0250102
+      ],
+      "notes": "Rating: 4.6/5 (1201 reviews)",
+      "google_place_id": "ChIJye0NlZh4bIcROyIMFikvpLA",
+      "rating": 4.6,
+      "user_ratings_total": 1201,
+      "types": [
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 132,
+      "name": "Three Dogs Tavern",
+      "address": "3390 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 854-1277",
+      "website": "http://threedogstavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762010599999996,
+        -105.03205349999999
+      ],
+      "notes": "Rating: 4.2/5 (591 reviews)",
+      "google_place_id": "ChIJEUNYV514bIcRGSwD5G1F964",
+      "rating": 4.2,
+      "user_ratings_total": 591,
+      "types": [
+        "restaurant",
+        "pub",
+        "bar",
+        "american_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 133,
+      "name": "Sports Lounge Off Broadway",
+      "address": "44 W Centennial Blvd, Highlands Ranch, CO 80129, USA",
+      "phone": "(303) 683-0022",
+      "website": "https://www.sportsloungebar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5619106,
+        -104.98825869999999
+      ],
+      "notes": "Rating: 4.1/5 (534 reviews)",
+      "google_place_id": "ChIJ389zeTOCbIcREgwlcx74mg4",
+      "rating": 4.1,
+      "user_ratings_total": 534,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 134,
+      "name": "Berkeley Inn",
+      "address": "3834 Tennyson St, Denver, CO 80212, USA",
+      "phone": "(303) 477-1834",
+      "website": "https://www.theberkeleyinn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7700544,
+        -105.04390339999999
+      ],
+      "notes": "Rating: 4.3/5 (435 reviews)",
+      "google_place_id": "ChIJ52EGHHiHa4cRjeuTqpl-LjU",
+      "rating": 4.3,
+      "user_ratings_total": 435,
+      "types": [
+        "bar",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 135,
+      "name": "The Monkey Barrel",
+      "address": "4401 Tejon St, Denver, CO 80211, USA",
+      "phone": "(720) 638-3655",
+      "website": "http://www.monkeybarrelbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7767994,
+        -105.01168729999999
+      ],
+      "notes": "Rating: 4.2/5 (1024 reviews)",
+      "google_place_id": "ChIJj-VCSWB4bIcRs0bF4hU8CwQ",
+      "rating": 4.2,
+      "user_ratings_total": 1024,
+      "types": [
+        "restaurant",
+        "bar",
+        "event_venue",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 136,
+      "name": "Occidental",
+      "address": "1950 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 291-0083",
+      "website": "http://occidentalbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.761938799999996,
+        -105.0109184
+      ],
+      "notes": "Rating: 4.2/5 (488 reviews)",
+      "google_place_id": "ChIJ_d1LEZN4bIcRRma0hYjTF8E",
+      "rating": 4.2,
+      "user_ratings_total": 488,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 137,
+      "name": "Mountain Pass Sports Bar",
+      "address": "6700 N Gaylord Rockies Blvd, Aurora, CO 80019, USA",
+      "phone": "(720) 574-1470",
+      "website": "https://www.marriott.com/hotels/hotel-information/restaurant/dengr-gaylord-rockies-resort-and-convention-center/",
+      "priority": "high",
+      "coordinates": [
+        39.817222099999995,
+        -104.7523863
+      ],
+      "notes": "Rating: 4.8/5 (3430 reviews)",
+      "google_place_id": "ChIJ20h7k9ZnbIcRhq3bvWpCVMQ",
+      "rating": 4.8,
+      "user_ratings_total": 3430,
+      "types": [
+        "wine_bar",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Bubba's 33",
+      "address": "2270 S Parker Rd, Aurora, CO 80231, USA",
+      "phone": "(303) 360-9933",
+      "website": "https://www.bubbas33.com/location/bubbas-33-auroraco/detail?utm_source=listing&utm_medium=search",
+      "priority": "high",
+      "coordinates": [
+        39.675855999999996,
+        -104.87101609999999
+      ],
+      "notes": "Rating: 4.4/5 (4125 reviews)",
+      "google_place_id": "ChIJRfxq_WB9bIcRH3bIC2dWC1Y",
+      "rating": 4.4,
+      "user_ratings_total": 4125,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 139,
+      "name": "In the Zone Sports Bar & Grill",
+      "address": "15600 W 44th Ave, Golden, CO 80403, USA",
+      "phone": "(303) 279-3888",
+      "website": "https://www.inthezonebar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.775461299999996,
+        -105.17559969999999
+      ],
+      "notes": "Rating: 4.1/5 (778 reviews)",
+      "google_place_id": "ChIJG8Cn4nSFa4cRnyzA6yiAQFM",
+      "rating": 4.1,
+      "user_ratings_total": 778,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 140,
+      "name": "Legends of Aurora Sports Grill",
+      "address": "13690 E Iliff Ave, Aurora, CO 80014, USA",
+      "phone": "(303) 671-0560",
+      "website": "http://legendsofaurora.com/",
+      "priority": "high",
+      "coordinates": [
+        39.674323699999995,
+        -104.8321919
+      ],
+      "notes": "Rating: 4.4/5 (1887 reviews)",
+      "google_place_id": "ChIJMYEx6ByIbIcR2BVJD4fN-so",
+      "rating": 4.4,
+      "user_ratings_total": 1887,
+      "types": [
+        "pizza_restaurant",
+        "bar_and_grill",
+        "karaoke",
+        "night_club",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 141,
+      "name": "Yard House",
+      "address": "8437 Park Meadows Center Dr, Lone Tree, CO 80124, USA",
+      "phone": "(303) 790-7453",
+      "website": "https://www.yardhouse.com/locations/co/lone-tree/lone-tree-park-meadows-mall/8339?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:lone-tree-co-8339_pl:locurl_rd:1037",
+      "priority": "high",
+      "coordinates": [
+        39.56169,
+        -104.8784
+      ],
+      "notes": "Rating: 4.4/5 (2935 reviews)",
+      "google_place_id": "ChIJp5IYpqSFbIcRiLp7OwIP10M",
+      "rating": 4.4,
+      "user_ratings_total": 2935,
+      "types": [
+        "bar_and_grill",
+        "meal_takeaway",
+        "vegetarian_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 142,
+      "name": "Stoney's Bar and Grill",
+      "address": "1111 Lincoln St, Denver, CO 80203, USA",
+      "phone": "(303) 830-6839",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-bar-and-grill",
+      "priority": "high",
+      "coordinates": [
+        39.7342314,
+        -104.986504
+      ],
+      "notes": "Rating: 4.4/5 (2496 reviews)",
+      "google_place_id": "ChIJfaIaDip_bIcRFzwCojaHsu8",
+      "rating": 4.4,
+      "user_ratings_total": 2496,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 143,
+      "name": "Twin Peaks",
+      "address": "299 E Flatiron Crossing Dr, Broomfield, CO 80021, USA",
+      "phone": "(303) 469-3825",
+      "website": "https://twinpeaksrestaurant.com/locations/flat-iron-co",
+      "priority": "high",
+      "coordinates": [
+        39.931263,
+        -105.12223999999999
+      ],
+      "notes": "Rating: 4.7/5 (6614 reviews)",
+      "google_place_id": "ChIJcZ3nzXyLa4cRMbwTE-W9fRk",
+      "rating": 4.7,
+      "user_ratings_total": 6614,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 144,
+      "name": "The Sportsbook Bar and Grill DTC",
+      "address": "9660 E Arapahoe Rd, Greenwood Village, CO 80112, USA",
+      "phone": "(303) 799-1300",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.5936167,
+        -104.877246
+      ],
+      "notes": "Rating: 4.4/5 (1526 reviews)",
+      "google_place_id": "ChIJVe3W6XaGbIcRI6FH28WxNTo",
+      "rating": 4.4,
+      "user_ratings_total": 1526,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 145,
+      "name": "Tom's Watch Bar - Coors Field",
+      "address": "1601 19th St Unit 100, Denver, CO 80202, USA",
+      "phone": "(303) 872-7557",
+      "website": "https://tomswatchbar.com/denver-coors-field/",
+      "priority": "high",
+      "coordinates": [
+        39.7544854,
+        -104.9967483
+      ],
+      "notes": "Rating: 4.8/5 (6646 reviews)",
+      "google_place_id": "ChIJedEujDV5bIcRB1SGOdPEoqY",
+      "rating": 4.8,
+      "user_ratings_total": 6646,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 146,
+      "name": "BJ's Restaurant & Brewhouse",
+      "address": "10446 Town Center Dr, Westminster, CO 80021, USA",
+      "phone": "(303) 389-6444",
+      "website": "https://www.bjsrestaurants.com/locations/co/westminster",
+      "priority": "high",
+      "coordinates": [
+        39.8881691,
+        -105.074265
+      ],
+      "notes": "Rating: 4.2/5 (2165 reviews)",
+      "google_place_id": "ChIJw-pTDiqKa4cR1zqIeanpr9s",
+      "rating": 4.2,
+      "user_ratings_total": 2165,
+      "types": [
+        "restaurant",
+        "bar",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 147,
+      "name": "30/70 Sports Bar & Grill",
+      "address": "1885 W 120th Ave #1300, Westminster, CO 80234, USA",
+      "phone": "(303) 955-6818",
+      "website": "http://3070sportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.9157574,
+        -105.0100712
+      ],
+      "notes": "Rating: 4.2/5 (947 reviews)",
+      "google_place_id": "ChIJ__9vsOp1bIcRWJqMCh7YkVQ",
+      "rating": 4.2,
+      "user_ratings_total": 947,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 148,
+      "name": "Coors Silver Bullet Bar",
+      "address": "8500 Peña Blvd, Denver, CO 80249, USA",
+      "phone": "(303) 342-6822",
+      "website": "https://www.flydenver.com/enjoy_relax/dine/coors_silver_bullet_bar",
+      "priority": "high",
+      "coordinates": [
+        39.8631759,
+        -104.6768262
+      ],
+      "notes": "Rating: 4.5/5 (1983 reviews)",
+      "google_place_id": "ChIJIYT55gtobIcRR_O1hLi5LNM",
+      "rating": 4.5,
+      "user_ratings_total": 1983,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 149,
+      "name": "Stoney's Uptown Joint",
+      "address": "1035 E 17th Ave, Denver, CO 80218, USA",
+      "phone": "(720) 485-5503",
+      "website": "https://www.stoneysbarandgrill.com/stoneys-uptown-joint",
+      "priority": "high",
+      "coordinates": [
+        39.7434583,
+        -104.97370509999999
+      ],
+      "notes": "Rating: 4.5/5 (1046 reviews)",
+      "google_place_id": "ChIJ3ZKpdjJ5bIcR9SzF7keSe0Q",
+      "rating": 4.5,
+      "user_ratings_total": 1046,
+      "types": [
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 150,
+      "name": "Windfall Brewing Co.",
+      "address": "14694 Orchard Pkwy Suite 400, Westminster, CO 80023, USA",
+      "phone": "(720) 531-5822",
+      "website": "http://windfallbrewing.co/",
+      "priority": "high",
+      "coordinates": [
+        39.9625829,
+        -104.99292659999999
+      ],
+      "notes": "Rating: 4.4/5 (939 reviews)",
+      "google_place_id": "ChIJQVbyTOl1bIcRk_9wgPleDz8",
+      "rating": 4.4,
+      "user_ratings_total": 939,
+      "types": [
+        "video_arcade",
+        "pub",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 151,
+      "name": "Twin Peaks",
+      "address": "8840 E Arapahoe Rd, Centennial, CO 80112, USA",
+      "phone": "(303) 779-8946",
+      "website": "https://twinpeaksrestaurant.com/locations/arapahoe-co",
+      "priority": "high",
+      "coordinates": [
+        39.5942406,
+        -104.88642639999999
+      ],
+      "notes": "Rating: 4.6/5 (8671 reviews)",
+      "google_place_id": "ChIJby-StH6GbIcRQXA5a6U1oCI",
+      "rating": 4.6,
+      "user_ratings_total": 8671,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 152,
+      "name": "Sideways Sports Lounge",
+      "address": "9134 W 88th Ave, Arvada, CO 80005, USA",
+      "phone": "(303) 424-7748",
+      "website": "https://www.facebook.com/SidewaysSports/",
+      "priority": "high",
+      "coordinates": [
+        39.8556557,
+        -105.0998925
+      ],
+      "notes": "Rating: 4.3/5 (274 reviews)",
+      "google_place_id": "ChIJWSXrrheJa4cRW2CrVcCvkvQ",
+      "rating": 4.3,
+      "user_ratings_total": 274,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 153,
+      "name": "The Point Bar & Grill",
+      "address": "4050 E 100th Ave, Thornton, CO 80229, USA",
+      "phone": "(303) 452-9353",
+      "website": "https://www.thepoint.bar/",
+      "priority": "high",
+      "coordinates": [
+        39.8770798,
+        -104.9393691
+      ],
+      "notes": "Rating: 4.2/5 (563 reviews)",
+      "google_place_id": "ChIJw8C6I812bIcR0E8Vhy2jiVE",
+      "rating": 4.2,
+      "user_ratings_total": 563,
+      "types": [
+        "mexican_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 154,
+      "name": "Bout Time Pub & Grub",
+      "address": "5225 W 80th Ave, Arvada, CO 80003, USA",
+      "phone": "(303) 650-2729",
+      "website": "https://www.bouttimepub.com/",
+      "priority": "high",
+      "coordinates": [
+        39.842642999999995,
+        -105.0538229
+      ],
+      "notes": "Rating: 4.3/5 (1039 reviews)",
+      "google_place_id": "ChIJ58vBtDeIa4cRTvdMJBlfks4",
+      "rating": 4.3,
+      "user_ratings_total": 1039,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 155,
+      "name": "Yard House",
+      "address": "1555 Court Pl, Denver, CO 80202, USA",
+      "phone": "(303) 572-9273",
+      "website": "https://www.yardhouse.com/locations/co/denver/denver-sheraton-downtown/8329?cmpid=br:yh_ag:ie_ch:loc_ca:YHGMB_sn:gmb_gt:denver-co-8329_pl:locurl_rd:1027",
+      "priority": "high",
+      "coordinates": [
+        39.7428271,
+        -104.98958809999999
+      ],
+      "notes": "Rating: 4.4/5 (6193 reviews)",
+      "google_place_id": "ChIJrXKvMdR4bIcR5EK3EkEjxwo",
+      "rating": 4.4,
+      "user_ratings_total": 6193,
+      "types": [
+        "bar_and_grill",
+        "meal_takeaway",
+        "vegetarian_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 156,
+      "name": "The Lazy Dog Sports Bar and Grill",
+      "address": "3100 Village Vista Dr, Erie, CO 80516, USA",
+      "phone": "(303) 664-5299",
+      "website": "http://thelazydog.com/",
+      "priority": "high",
+      "coordinates": [
+        40.0008888,
+        -105.0215454
+      ],
+      "notes": "Rating: 4.2/5 (1336 reviews)",
+      "google_place_id": "ChIJO6uzo5AKbIcRLYxUaG0ueDo",
+      "rating": 4.2,
+      "user_ratings_total": 1336,
+      "types": [
+        "barbecue_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "point_of_interest",
+        "food",
+        "establishment"
+      ]
+    },
+    {
+      "id": 157,
+      "name": "The 99ers Sports Bar",
+      "address": "909 E Colfax Ave, Denver, CO 80218, USA",
+      "phone": "(720) 573-9581",
+      "website": "http://www.the99erssportsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7401907,
+        -104.9756448
+      ],
+      "notes": "Rating: 4.9/5 (86 reviews)",
+      "google_place_id": "ChIJkzzPA6x5bIcRtAWA-saSl0s",
+      "rating": 4.9,
+      "user_ratings_total": 86,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 158,
+      "name": "Jackson's LODO",
+      "address": "1520 20th St, Denver, CO 80202, USA",
+      "phone": "(303) 298-7625",
+      "website": "https://www.jacksonslodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754511699999995,
+        -104.9950794
+      ],
+      "notes": "Rating: 4.2/5 (1724 reviews)",
+      "google_place_id": "ChIJtdZf_Nx4bIcRyw74Mfs3USA",
+      "rating": 4.2,
+      "user_ratings_total": 1724,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 159,
+      "name": "Society Sports and Spirits",
+      "address": "1434 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 517-7303",
+      "website": "http://www.societydenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.749086299999995,
+        -105.0008233
+      ],
+      "notes": "Rating: 4.6/5 (1050 reviews)",
+      "google_place_id": "ChIJz8T2UsR4bIcRSmwEIMluO2s",
+      "rating": 4.6,
+      "user_ratings_total": 1050,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 160,
+      "name": "Viewhouse Ballpark",
+      "address": "2015 Market St, Denver, CO 80205, USA",
+      "phone": "(720) 878-2015",
+      "website": "https://www.viewhouse.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7540756,
+        -104.99330979999999
+      ],
+      "notes": "Rating: 4.4/5 (10320 reviews)",
+      "google_place_id": "ChIJ8xSPRtx4bIcRjRU0wgaF2gE",
+      "rating": 4.4,
+      "user_ratings_total": 10320,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 161,
+      "name": "The Fainting Goat Pub",
+      "address": "846 Broadway, Denver, CO 80203, USA",
+      "phone": "(855) 681-7817",
+      "website": "http://thefaintinggoatdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.729968,
+        -104.987174
+      ],
+      "notes": "Rating: 4.3/5 (910 reviews)",
+      "google_place_id": "ChIJQWcQOCh_bIcRCQyVNFvTGZo",
+      "rating": 4.3,
+      "user_ratings_total": 910,
+      "types": [
+        "bar_and_grill",
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 162,
+      "name": "Colorado Campfire",
+      "address": "400 E 19th Ave, Denver, CO 80203, USA",
+      "phone": "(720) 612-4604",
+      "website": "https://www.campfiredenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7458984,
+        -104.98198520000001
+      ],
+      "notes": "Rating: 4.4/5 (1267 reviews)",
+      "google_place_id": "ChIJgzygBCl5bIcRMMMFtJzroBw",
+      "rating": 4.4,
+      "user_ratings_total": 1267,
+      "types": [
+        "american_restaurant",
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 163,
+      "name": "The Hound",
+      "address": "3575 S Yosemite St, Denver, CO 80237, USA",
+      "phone": "(303) 694-0454",
+      "website": "http://thehoundpub.com/",
+      "priority": "high",
+      "coordinates": [
+        39.6511947,
+        -104.88571209999999
+      ],
+      "notes": "Rating: 4.4/5 (662 reviews)",
+      "google_place_id": "ChIJRV67naKHbIcRNaCuzpdeiyY",
+      "rating": 4.4,
+      "user_ratings_total": 662,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 164,
+      "name": "Candlelight Tavern",
+      "address": "383 S Pearl St, Denver, CO 80209, USA",
+      "phone": "(303) 778-9530",
+      "website": "http://candlelighttavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.709632,
+        -104.98063479999999
+      ],
+      "notes": "Rating: 4.5/5 (876 reviews)",
+      "google_place_id": "ChIJTW6oReN-bIcRm4M6YDz5bGo",
+      "rating": 4.5,
+      "user_ratings_total": 876,
+      "types": [
+        "bar",
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "pub",
+        "night_club",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 165,
+      "name": "FlyteCo Tower",
+      "address": "3120 Uinta St, Denver, CO 80238, USA",
+      "phone": "(720) 708-8833",
+      "website": "https://flytecotower.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7606718,
+        -104.89203599999999
+      ],
+      "notes": "Rating: 4.5/5 (1069 reviews)",
+      "google_place_id": "ChIJkeev7cF7bIcR6Egf3H2BTbc",
+      "rating": 4.5,
+      "user_ratings_total": 1069,
+      "types": [
+        "restaurant",
+        "video_arcade",
+        "bowling_alley",
+        "pub",
+        "bar",
+        "sports_complex",
+        "event_venue",
+        "sports_activity_location",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 166,
+      "name": "Chopper's Sports Grill",
+      "address": "80 S Madison St, Denver, CO 80209, USA",
+      "phone": "(303) 399-4448",
+      "website": "https://chopperssportsgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7149292,
+        -104.94588569999999
+      ],
+      "notes": "Rating: 4/5 (728 reviews)",
+      "google_place_id": "ChIJQeU1a5t-bIcR_Jv53c3JZ9s",
+      "rating": 4,
+      "user_ratings_total": 728,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Highland Tavern",
+      "address": "3400 Navajo St, Denver, CO 80211, USA",
+      "phone": "(303) 433-1990",
+      "website": "http://www.highlandtavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7645954,
+        -105.00393389999999
+      ],
+      "notes": "Rating: 4.6/5 (1710 reviews)",
+      "google_place_id": "ChIJq9D3xO14bIcR1yI2q5CCwjg",
+      "rating": 4.6,
+      "user_ratings_total": 1710,
+      "types": [
+        "bar",
+        "hamburger_restaurant",
+        "sandwich_shop",
+        "bar_and_grill",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 168,
+      "name": "The Cherry Cricket",
+      "address": "2641 E 2nd Ave, Denver, CO 80206, USA",
+      "phone": "(303) 322-7666",
+      "website": "https://cherrycricket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.719586299999996,
+        -104.9563501
+      ],
+      "notes": "Rating: 4.5/5 (6345 reviews)",
+      "google_place_id": "ChIJIzsCgJZ-bIcRJ8wt6D2vSoQ",
+      "rating": 4.5,
+      "user_ratings_total": 6345,
+      "types": [
+        "hamburger_restaurant",
+        "bar_and_grill",
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 169,
+      "name": "Origins Sports Bar & Grill",
+      "address": "266 S Downing St Unit B, Denver, CO 80209, USA",
+      "phone": "(303) 635-6691",
+      "website": "https://www.originsbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7117492,
+        -104.9729299
+      ],
+      "notes": "Rating: 4.4/5 (70 reviews)",
+      "google_place_id": "ChIJDajH0jl_bIcRMCz9sFLYXps",
+      "rating": 4.4,
+      "user_ratings_total": 70,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 170,
+      "name": "Sports Station Bar and Grill",
+      "address": "850 Dayton St, Aurora, CO 80010, USA",
+      "phone": "(303) 343-2950",
+      "website": null,
+      "priority": "high",
+      "coordinates": [
+        39.7300865,
+        -104.8749115
+      ],
+      "notes": "Rating: 4.1/5 (289 reviews)",
+      "google_place_id": "ChIJ4RlJfOx8bIcRfRRx-Ew7iuY",
+      "rating": 4.1,
+      "user_ratings_total": 289,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 171,
+      "name": "The DNVR Bar",
+      "address": "2239 E Colfax Ave, Denver, CO 80206, USA",
+      "phone": "(303) 551-2668",
+      "website": "http://www.dnvrbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7402661,
+        -104.96000869999999
+      ],
+      "notes": "Rating: 4.4/5 (619 reviews)",
+      "google_place_id": "ChIJ-x3lFPZ_bIcROx3FgVC9fHM",
+      "rating": 4.4,
+      "user_ratings_total": 619,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 172,
+      "name": "Henry's Tavern",
+      "address": "500 16th St Mall Suite 184B, Denver, CO 80202, USA",
+      "phone": "(720) 399-8466",
+      "website": "https://henrystavern.com/location.php?c=denver",
+      "priority": "high",
+      "coordinates": [
+        39.7442771,
+        -104.99129479999999
+      ],
+      "notes": "Rating: 4.1/5 (3299 reviews)",
+      "google_place_id": "ChIJDzcNp9Z4bIcR9VUgh8z4uRM",
+      "rating": 4.1,
+      "user_ratings_total": 3299,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 173,
+      "name": "Stout Street Social",
+      "address": "1400 Stout St, Denver, CO 80202, USA",
+      "phone": "(720) 214-9100",
+      "website": "http://www.stoutstsocial.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7440941,
+        -104.9949255
+      ],
+      "notes": "Rating: 4.3/5 (3239 reviews)",
+      "google_place_id": "ChIJE2oNutF4bIcRNZEeHwOJCxo",
+      "rating": 4.3,
+      "user_ratings_total": 3239,
+      "types": [
+        "american_restaurant",
+        "sushi_restaurant",
+        "pub",
+        "bar",
+        "japanese_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 174,
+      "name": "Dierks Bentley's Whiskey Row Denver",
+      "address": "1946 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 515-7082",
+      "website": "https://dierkswhiskeyrow.com/denver-co/vip-bottle-service/?utm_source=GMB&utm_medium=local&utm_campaign=denver",
+      "priority": "medium",
+      "coordinates": [
+        39.7532393,
+        -104.9936434
+      ],
+      "notes": "Rating: 3.7/5 (1443 reviews)",
+      "google_place_id": "ChIJP5_6s0l5bIcRcsD6KY0rlZw",
+      "rating": 3.7,
+      "user_ratings_total": 1443,
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "night_club",
+        "bar_and_grill",
+        "bar",
+        "food",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 175,
+      "name": "Wally's Wisconsin Tavern",
+      "address": "1417 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 800-2652",
+      "website": "http://wallyswisconsin.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7484302,
+        -105.00050569999999
+      ],
+      "notes": "Rating: 4.3/5 (831 reviews)",
+      "google_place_id": "ChIJ_6wqpsV4bIcRZHrcTdlpVBk",
+      "rating": 4.3,
+      "user_ratings_total": 831,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 176,
+      "name": "Hayter's & Co.",
+      "address": "1920 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 513-3095",
+      "website": "http://www.haytersandco.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7535861,
+        -104.9949948
+      ],
+      "notes": "Rating: 4/5 (653 reviews)",
+      "google_place_id": "ChIJMzV_8tx4bIcRfDkgXEBqgw8",
+      "rating": 4,
+      "user_ratings_total": 653,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 177,
+      "name": "The Celtic on Market",
+      "address": "1400 Market St, Denver, CO 80202, USA",
+      "phone": "(303) 484-1066",
+      "website": "http://celticonmarket.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7479417,
+        -105.0003833
+      ],
+      "notes": "Rating: 4.3/5 (1134 reviews)",
+      "google_place_id": "ChIJe51joMV4bIcRywyH7LITQOI",
+      "rating": 4.3,
+      "user_ratings_total": 1134,
+      "types": [
+        "pub",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 178,
+      "name": "Swanky's Vittles and Libations",
+      "address": "1938 Blake St, Denver, CO 80202, USA",
+      "phone": "(720) 483-9699",
+      "website": "http://swankys.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7537667,
+        -104.9946583
+      ],
+      "notes": "Rating: 4.5/5 (617 reviews)",
+      "google_place_id": "ChIJJz7l9Nx4bIcRrfm4mBbp0cI",
+      "rating": 4.5,
+      "user_ratings_total": 617,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 179,
+      "name": "Thirsty Lion",
+      "address": "1605 Wynkoop St, Denver, CO 80202, USA",
+      "phone": "(303) 623-0316",
+      "website": "https://www.thirstylionrestaurant.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7522289,
+        -105.0009956
+      ],
+      "notes": "Rating: 4.4/5 (4260 reviews)",
+      "google_place_id": "ChIJC1GYhcN4bIcRVccmHDESBIE",
+      "rating": 4.4,
+      "user_ratings_total": 4260,
+      "types": [
+        "restaurant",
+        "brunch_restaurant",
+        "bar",
+        "american_restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 180,
+      "name": "Icehouse Tavern",
+      "address": "1801 Wynkoop St # 150, Denver, CO 80202, USA",
+      "phone": "(303) 292-3775",
+      "website": "http://www.icehouselodo.com/",
+      "priority": "high",
+      "coordinates": [
+        39.754346,
+        -104.99795309999999
+      ],
+      "notes": "Rating: 4.2/5 (661 reviews)",
+      "google_place_id": "ChIJdz1WH8N4bIcRuZs3WdUQUjA",
+      "rating": 4.2,
+      "user_ratings_total": 661,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 181,
+      "name": "Tony Tenderonis",
+      "address": "1937 Market St, Denver, CO 80202, USA",
+      "phone": "(720) 542-8495",
+      "website": "http://www.tonytenderonis.com/",
+      "priority": "high",
+      "coordinates": [
+        39.753398,
+        -104.99426
+      ],
+      "notes": "Rating: 4.8/5 (196 reviews)",
+      "google_place_id": "ChIJmdC-4bJ5bIcRPTQTrtp18xw",
+      "rating": 4.8,
+      "user_ratings_total": 196,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 182,
+      "name": "One Shot Back",
+      "address": "2134 Curtis Street Ste 101, Denver, CO 80205, USA",
+      "phone": "(720) 524-6353",
+      "website": "http://oneshotback.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7520974,
+        -104.9879625
+      ],
+      "notes": "Rating: 4.9/5 (195 reviews)",
+      "google_place_id": "ChIJx1lh6u95bIcRjInlA9CBpg4",
+      "rating": 4.9,
+      "user_ratings_total": 195,
+      "types": [
+        "golf_course",
+        "athletic_field",
+        "sports_complex",
+        "sports_activity_location",
+        "bar",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Brooklyn's At Ball Arena",
+      "address": "901 Auraria Pkwy, Denver, CO 80204, USA",
+      "phone": "(303) 607-0002",
+      "website": "https://brooklynsballarena.com/",
+      "priority": "medium",
+      "coordinates": [
+        39.7470381,
+        -105.0076126
+      ],
+      "notes": "Rating: 3.9/5 (1436 reviews)",
+      "google_place_id": "ChIJsRODlcd4bIcRg1OK-N72S6w",
+      "rating": 3.9,
+      "user_ratings_total": 1436,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 184,
+      "name": "RiNo Beer Garden",
+      "address": "3800 Walnut St, Denver, CO 80205, USA",
+      "phone": "(303) 295-3800",
+      "website": "http://rinobeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.770147,
+        -104.971323
+      ],
+      "notes": "Rating: 4.4/5 (1086 reviews)",
+      "google_place_id": "ChIJqR4RLBB5bIcRPt2a0tE5Bo4",
+      "rating": 4.4,
+      "user_ratings_total": 1086,
+      "types": [
+        "restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 185,
+      "name": "Will Call",
+      "address": "3043 Brighton Blvd, Denver, CO 80216, USA",
+      "phone": "(720) 484-6428",
+      "website": "http://www.willcalldenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.765655599999995,
+        -104.9854333
+      ],
+      "notes": "Rating: 4.4/5 (499 reviews)",
+      "google_place_id": "ChIJkZ75mx15bIcRzHW3z5iz6Bc",
+      "rating": 4.4,
+      "user_ratings_total": 499,
+      "types": [
+        "bar",
+        "bar_and_grill",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 186,
+      "name": "Number Thirty Eight",
+      "address": "3560 Chestnut Pl, Denver, CO 80216, USA",
+      "phone": "(303) 493-6651",
+      "website": "http://nmbr38.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7724082,
+        -104.97940109999999
+      ],
+      "notes": "Rating: 4.3/5 (1070 reviews)",
+      "google_place_id": "ChIJq6pqfAR5bIcRTeUWs5sBtt4",
+      "rating": 4.3,
+      "user_ratings_total": 1070,
+      "types": [
+        "bar",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 187,
+      "name": "The British Bulldog",
+      "address": "2052 Stout St, Denver, CO 80205, USA",
+      "phone": "(303) 295-7974",
+      "website": "https://www.britishbulldogdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7501791,
+        -104.9871033
+      ],
+      "notes": "Rating: 4.5/5 (1135 reviews)",
+      "google_place_id": "ChIJ_ywSXdh4bIcRwStJfqebByQ",
+      "rating": 4.5,
+      "user_ratings_total": 1135,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 188,
+      "name": "Federales Tacos & Tequila - RiNo, Denver",
+      "address": "2901 Larimer St, Denver, CO 80205, USA",
+      "phone": "(303) 317-6262",
+      "website": "https://www.federalesdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7615853,
+        -104.9816542
+      ],
+      "notes": "Rating: 4.6/5 (2253 reviews)",
+      "google_place_id": "ChIJz_QWYr15bIcRKANnIUWLePc",
+      "rating": 4.6,
+      "user_ratings_total": 2253,
+      "types": [
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 189,
+      "name": "The Horseshoe Lounge",
+      "address": "414 E 20th Ave, Denver, CO 80205, USA",
+      "phone": "(303) 832-1180",
+      "website": "http://www.thehorseshoelounge.com/",
+      "priority": "high",
+      "coordinates": [
+        39.74745,
+        -104.9818801
+      ],
+      "notes": "Rating: 4.5/5 (732 reviews)",
+      "google_place_id": "ChIJX0Pw8ih5bIcRaERXtSbl8hs",
+      "rating": 4.5,
+      "user_ratings_total": 732,
+      "types": [
+        "night_club",
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 190,
+      "name": "Recess Beer Garden",
+      "address": "2715 17th St #103, Denver, CO 80211, USA",
+      "phone": "(720) 638-0020",
+      "website": "https://www.recessbeergarden.com/",
+      "priority": "high",
+      "coordinates": [
+        39.76157,
+        -105.0104605
+      ],
+      "notes": "Rating: 4.4/5 (1845 reviews)",
+      "google_place_id": "ChIJ_8-mapN4bIcReXBvTCe4pAM",
+      "rating": 4.4,
+      "user_ratings_total": 1845,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 191,
+      "name": "Pub on Penn",
+      "address": "1278 Pennsylvania St, Denver, CO 80203, USA",
+      "phone": "(303) 861-8638",
+      "website": "http://www.pub-on-penn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7367753,
+        -104.98082699999999
+      ],
+      "notes": "Rating: 4.1/5 (834 reviews)",
+      "google_place_id": "ChIJ5e74itR-bIcRBymHHQRL9jE",
+      "rating": 4.1,
+      "user_ratings_total": 834,
+      "types": [
+        "bar",
+        "pub",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 192,
+      "name": "Spot Bar & Grill",
+      "address": "98 S Pennsylvania St, Denver, CO 80209, USA",
+      "phone": "(303) 733-1299",
+      "website": "http://www.spotbarandgrill.com/",
+      "priority": "high",
+      "coordinates": [
+        39.714850999999996,
+        -104.981259
+      ],
+      "notes": "Rating: 4.3/5 (424 reviews)",
+      "google_place_id": "ChIJTb6-a-F-bIcRoHz3AGNP7PM",
+      "rating": 4.3,
+      "user_ratings_total": 424,
+      "types": [
+        "bar_and_grill",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 193,
+      "name": "Campus Lounge",
+      "address": "701 S University Blvd, Denver, CO 80209, USA",
+      "phone": "(720) 379-5671",
+      "website": "https://www.campusdenver.com/",
+      "priority": "high",
+      "coordinates": [
+        39.703747,
+        -104.95968099999999
+      ],
+      "notes": "Rating: 4.5/5 (567 reviews)",
+      "google_place_id": "ChIJo6GUYIp-bIcRyf5yaG459Q8",
+      "rating": 4.5,
+      "user_ratings_total": 567,
+      "types": [
+        "bar_and_grill",
+        "night_club",
+        "american_restaurant",
+        "sports_complex",
+        "sports_activity_location",
+        "event_venue",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 194,
+      "name": "F1 Arcade Denver",
+      "address": "2734 Walnut St, Denver, CO 80205, USA",
+      "phone": "(720) 776-3131",
+      "website": "https://f1arcade.com/us/denver?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_term=denver",
+      "priority": "high",
+      "coordinates": [
+        39.7606754,
+        -104.9841297
+      ],
+      "notes": "Rating: 4.4/5 (198 reviews)",
+      "google_place_id": "ChIJQ1QmLwB5bIcRYVb6stUGEMs",
+      "rating": 4.4,
+      "user_ratings_total": 198,
+      "types": [
+        "bar",
+        "video_arcade",
+        "bar_and_grill",
+        "event_venue",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 195,
+      "name": "Highland Tap & Burger",
+      "address": "2219 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 287-4493",
+      "website": "https://www.tapandburger.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762284699999995,
+        -105.0133257
+      ],
+      "notes": "Rating: 4.2/5 (2004 reviews)",
+      "google_place_id": "ChIJ7bj3tZN4bIcRwAQ9GQZpKgU",
+      "rating": 4.2,
+      "user_ratings_total": 2004,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 196,
+      "name": "Three Dogs Tavern",
+      "address": "3390 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 854-1277",
+      "website": "http://threedogstavern.com/",
+      "priority": "high",
+      "coordinates": [
+        39.762010599999996,
+        -105.03205349999999
+      ],
+      "notes": "Rating: 4.2/5 (591 reviews)",
+      "google_place_id": "ChIJEUNYV514bIcRGSwD5G1F964",
+      "rating": 4.2,
+      "user_ratings_total": 591,
+      "types": [
+        "restaurant",
+        "pub",
+        "american_restaurant",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 197,
+      "name": "Federal Bar and Grill",
+      "address": "2544 Federal Blvd, Denver, CO 80211, USA",
+      "phone": "(303) 728-9479",
+      "website": "https://www.thefedbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7545092,
+        -105.0250102
+      ],
+      "notes": "Rating: 4.6/5 (1201 reviews)",
+      "google_place_id": "ChIJye0NlZh4bIcROyIMFikvpLA",
+      "rating": 4.6,
+      "user_ratings_total": 1201,
+      "types": [
+        "bar_and_grill",
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 198,
+      "name": "The Monkey Barrel",
+      "address": "4401 Tejon St, Denver, CO 80211, USA",
+      "phone": "(720) 638-3655",
+      "website": "http://www.monkeybarrelbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7767994,
+        -105.01168729999999
+      ],
+      "notes": "Rating: 4.2/5 (1024 reviews)",
+      "google_place_id": "ChIJj-VCSWB4bIcRs0bF4hU8CwQ",
+      "rating": 4.2,
+      "user_ratings_total": 1024,
+      "types": [
+        "restaurant",
+        "event_venue",
+        "bar",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 199,
+      "name": "Forest Room 5",
+      "address": "2532 15th St, Denver, CO 80211, USA",
+      "phone": "(303) 433-7001",
+      "website": null,
+      "priority": "high",
+      "coordinates": [
+        39.7577912,
+        -105.0112783
+      ],
+      "notes": "Rating: 4.2/5 (1681 reviews)",
+      "google_place_id": "ChIJ8WhM_ZR4bIcRdta-Gv-W0uU",
+      "rating": 4.2,
+      "user_ratings_total": 1681,
+      "types": [
+        "art_gallery",
+        "night_club",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 200,
+      "name": "Occidental",
+      "address": "1950 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(720) 291-0083",
+      "website": "http://occidentalbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.761938799999996,
+        -105.0109184
+      ],
+      "notes": "Rating: 4.2/5 (488 reviews)",
+      "google_place_id": "ChIJ_d1LEZN4bIcRRma0hYjTF8E",
+      "rating": 4.2,
+      "user_ratings_total": 488,
+      "types": [
+        "bar",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 201,
+      "name": "My Brother's Bar",
+      "address": "2376 15th St, Denver, CO 80202, USA",
+      "phone": "(303) 455-9991",
+      "website": "http://www.mybrothersbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7562205,
+        -105.0093141
+      ],
+      "notes": "Rating: 4.5/5 (2836 reviews)",
+      "google_place_id": "ChIJh1Z5TpV4bIcRABuUrCOahzo",
+      "rating": 4.5,
+      "user_ratings_total": 2836,
+      "types": [
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 202,
+      "name": "Fire On The Mountain",
+      "address": "3801 W 32nd Ave, Denver, CO 80211, USA",
+      "phone": "(303) 480-9464",
+      "website": "https://www.fotmdenver.com/location/highlands/",
+      "priority": "high",
+      "coordinates": [
+        39.762271299999995,
+        -105.03722599999999
+      ],
+      "notes": "Rating: 4.5/5 (3921 reviews)",
+      "google_place_id": "ChIJtxUisXyHa4cRfRpZCKJMorM",
+      "rating": 4.5,
+      "user_ratings_total": 3921,
+      "types": [
+        "hamburger_restaurant",
+        "american_restaurant",
+        "bar",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 203,
+      "name": "The Sportsbook Bar & Grill Highlands Ranch",
+      "address": "52 Springer Dr, Highlands Ranch, CO 80129, USA",
+      "phone": "(720) 762-5896",
+      "website": "http://www.thesbbar.com/",
+      "priority": "high",
+      "coordinates": [
+        39.559188000000006,
+        -104.9883576
+      ],
+      "notes": "Rating: 4.4/5 (526 reviews)",
+      "google_place_id": "ChIJT2yuVieDbIcRwWLl82DQkoU",
+      "rating": 4.4,
+      "user_ratings_total": 526,
+      "types": [
+        "bar",
+        "american_restaurant",
+        "restaurant",
+        "food",
+        "point_of_interest",
+        "establishment"
+      ]
+    },
+    {
+      "id": 204,
+      "name": "Berkeley Inn",
+      "address": "3834 Tennyson St, Denver, CO 80212, USA",
+      "phone": "(303) 477-1834",
+      "website": "https://www.theberkeleyinn.com/",
+      "priority": "high",
+      "coordinates": [
+        39.7700544,
+        -105.04390339999999
+      ],
+      "notes": "Rating: 4.3/5 (435 reviews)",
+      "google_place_id": "ChIJ52EGHHiHa4cRjeuTqpl-LjU",
+      "rating": 4.3,
+      "user_ratings_total": 435,
+      "types": [
+        "bar",
+        "event_venue",
+        "point_of_interest",
+        "establishment"
+      ]
+    }
+  ],
+  "nextId": 205,
+  "lastUpdated": "2025-10-15T18:40:43.100Z"
+}

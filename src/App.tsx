@@ -1,0 +1,351 @@
+import { useState } from 'react'
+import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
+import { Icon } from 'leaflet'
+import 'leaflet/dist/leaflet.css'
+import barsData from './data/bars.json'
+
+// Fix for default markers in react-leaflet
+const defaultIcon = new Icon({
+  iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
+  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+  iconSize: [25, 41],
+  iconAnchor: [12, 41],
+  popupAnchor: [1, -34],
+  shadowSize: [41, 41]
+})
+
+// Priority colors
+const getPriorityColor = (priority: string) => {
+  switch (priority.toLowerCase()) {
+    case 'high': return 'bg-red-500'
+    case 'medium': return 'bg-yellow-500'
+    case 'low': return 'bg-green-500'
+    default: return 'bg-gray-500'
+  }
+}
+
+// AI Priority colors (slightly different shades)
+const getAIPriorityColor = (priority: string) => {
+  switch (priority.toLowerCase()) {
+    case 'high': return 'bg-red-600'
+    case 'medium': return 'bg-yellow-600'
+    case 'low': return 'bg-green-600'
+    default: return 'bg-gray-600'
+  }
+}
+
+// OpenAI Priority colors (purple shades)
+const getOpenAIPriorityColor = (priority: string) => {
+  switch (priority.toLowerCase()) {
+    case 'high': return 'bg-purple-600'
+    case 'medium': return 'bg-purple-500'
+    case 'low': return 'bg-purple-400'
+    default: return 'bg-gray-500'
+  }
+}
+
+function App() {
+  const [selectedPriority, setSelectedPriority] = useState<string>('all')
+  const [selectedBar, setSelectedBar] = useState<any>(null)
+  const [showAIAnalysis, setShowAIAnalysis] = useState<boolean>(false)
+
+  const filteredBars = selectedPriority === 'all' 
+    ? barsData.bars 
+    : barsData.bars.filter(bar => bar.priority === selectedPriority)
+
+  return (
+    <div className="h-screen flex flex-col">
+      {/* Header */}
+      <header className="bg-blue-600 text-white p-4 shadow-lg">
+        <h1 className="text-2xl font-bold">Denver Sports Bars Tracker</h1>
+        <p className="text-blue-100">Map and prioritize bars for your service targeting</p>
+      </header>
+
+      {/* Controls */}
+      <div className="bg-gray-100 p-4 border-b">
+        <div className="flex flex-wrap gap-4 items-center">
+          <div>
+            <label className="block text-sm font-medium text-gray-700 mb-1">
+              Filter by Priority:
+            </label>
+            <select 
+              value={selectedPriority} 
+              onChange={(e) => setSelectedPriority(e.target.value)}
+              className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+            >
+              <option value="all">All Bars</option>
+              <option value="high">High Priority</option>
+              <option value="medium">Medium Priority</option>
+              <option value="low">Low Priority</option>
+            </select>
+          </div>
+          
+          <div className="flex items-center gap-2">
+            <input
+              type="checkbox"
+              id="showAI"
+              checked={showAIAnalysis}
+              onChange={(e) => setShowAIAnalysis(e.target.checked)}
+              className="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded"
+            />
+            <label htmlFor="showAI" className="text-sm font-medium text-gray-700">
+              Show AI Analysis
+            </label>
+          </div>
+          
+          <div className="text-sm text-gray-600">
+            Showing {filteredBars.length} of {barsData.bars.length} bars
+            {showAIAnalysis && (
+              <span className="ml-2 text-blue-600">
+                • {barsData.bars.filter(bar => bar.ai_priority).length} with AI analysis
+              </span>
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* Map and Sidebar */}
+      <div className="flex-1 flex">
+        {/* Map */}
+        <div className="flex-1">
+          <MapContainer
+            center={[39.7508, -104.9965]} // Denver center
+            zoom={13}
+            className="h-full w-full"
+          >
+            <TileLayer
+              url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+            />
+            {filteredBars.map((bar) => (
+              <Marker
+                key={bar.id}
+                position={[bar.coordinates[0], bar.coordinates[1]]}
+                icon={defaultIcon}
+                eventHandlers={{
+                  click: () => setSelectedBar(bar)
+                }}
+              >
+                <Popup>
+                  <div className="p-2">
+                    <h3 className="font-bold text-lg">{bar.name}</h3>
+                    <p className="text-sm text-gray-600">{bar.address}</p>
+                    <p className="text-sm">{bar.phone}</p>
+                    <div className="flex items-center gap-2 mt-2">
+                      <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(bar.priority)}`}>
+                        {bar.priority.toUpperCase()}
+                      </span>
+                      {showAIAnalysis && bar.ai_priority && (
+                        <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor(bar.ai_priority)}`}>
+                          G: {bar.ai_priority.toUpperCase()}
+                        </span>
+                      )}
+                      {showAIAnalysis && bar.openai_priority && (
+                        <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(bar.openai_priority)}`}>
+                          O: {bar.openai_priority.toUpperCase()}
+                        </span>
+                      )}
+                    </div>
+                    {showAIAnalysis && (bar.ai_confidence || bar.openai_confidence) && (
+                      <div className="text-xs text-gray-500 mt-1">
+                        {bar.ai_confidence && <span>Gemini: {bar.ai_confidence}%</span>}
+                        {bar.ai_confidence && bar.openai_confidence && <span> • </span>}
+                        {bar.openai_confidence && <span>OpenAI: {bar.openai_confidence}%</span>}
+                      </div>
+                    )}
+                  </div>
+                </Popup>
+              </Marker>
+            ))}
+          </MapContainer>
+        </div>
+
+        {/* Sidebar */}
+        <div className="w-80 bg-white border-l shadow-lg overflow-y-auto">
+          {selectedBar ? (
+            <div className="p-4">
+              <h2 className="text-xl font-bold mb-4">{selectedBar.name}</h2>
+              <div className="space-y-3">
+                <div>
+                  <label className="text-sm font-medium text-gray-700">Address:</label>
+                  <p className="text-sm">{selectedBar.address}</p>
+                </div>
+                <div>
+                  <label className="text-sm font-medium text-gray-700">Phone:</label>
+                  <p className="text-sm">{selectedBar.phone}</p>
+                </div>
+                <div>
+                  <label className="text-sm font-medium text-gray-700">Website:</label>
+                  <a href={selectedBar.website} target="_blank" rel="noopener noreferrer" className="text-sm text-blue-600 hover:underline">
+                    {selectedBar.website}
+                  </a>
+                </div>
+                <div>
+                  <label className="text-sm font-medium text-gray-700">Priority:</label>
+                  <div className="flex items-center gap-2 mt-1">
+                    <span className={`px-2 py-1 rounded text-xs text-white ${getPriorityColor(selectedBar.priority)}`}>
+                      {selectedBar.priority.toUpperCase()}
+                    </span>
+                    {showAIAnalysis && selectedBar.ai_priority && (
+                      <span className={`px-2 py-1 rounded text-xs text-white ${getAIPriorityColor(selectedBar.ai_priority)}`}>
+                        G: {selectedBar.ai_priority.toUpperCase()}
+                      </span>
+                    )}
+                    {showAIAnalysis && selectedBar.openai_priority && (
+                      <span className={`px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
+                        O: {selectedBar.openai_priority.toUpperCase()}
+                      </span>
+                    )}
+                  </div>
+                </div>
+                
+                {showAIAnalysis && (selectedBar.ai_priority || selectedBar.openai_priority) && (
+                  <div className="space-y-3">
+                    {/* Gemini Analysis */}
+                    {selectedBar.ai_priority && (
+                      <div className="bg-blue-50 p-3 rounded-lg border border-blue-200">
+                        <h4 className="text-sm font-semibold text-blue-800 mb-2">🤖 Gemini Analysis</h4>
+                        <div className="space-y-2">
+                          <div>
+                            <label className="text-xs font-medium text-blue-700">Priority:</label>
+                            <span className={`ml-2 px-2 py-1 rounded text-xs text-white ${getAIPriorityColor(selectedBar.ai_priority)}`}>
+                              {selectedBar.ai_priority.toUpperCase()}
+                            </span>
+                            {selectedBar.ai_confidence && (
+                              <span className="ml-2 text-xs text-blue-600">
+                                ({selectedBar.ai_confidence}% confidence)
+                              </span>
+                            )}
+                          </div>
+                          
+                          {selectedBar.ai_reasoning && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Reasoning:</label>
+                              <p className="text-xs text-blue-600 mt-1">{selectedBar.ai_reasoning}</p>
+                            </div>
+                          )}
+                          
+                          {selectedBar.ai_key_factors && selectedBar.ai_key_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Key Factors:</label>
+                              <ul className="text-xs text-blue-600 mt-1 list-disc list-inside">
+                                {selectedBar.ai_key_factors.map((factor: string, index: number) => (
+                                  <li key={index}>{factor}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          
+                          {selectedBar.ai_sales_notes && (
+                            <div>
+                              <label className="text-xs font-medium text-blue-700">Sales Notes:</label>
+                              <p className="text-xs text-blue-600 mt-1">{selectedBar.ai_sales_notes}</p>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* OpenAI Analysis */}
+                    {selectedBar.openai_priority && (
+                      <div className="bg-purple-50 p-3 rounded-lg border border-purple-200">
+                        <h4 className="text-sm font-semibold text-purple-800 mb-2">🧠 OpenAI Analysis</h4>
+                        <div className="space-y-2">
+                          <div>
+                            <label className="text-xs font-medium text-purple-700">Priority:</label>
+                            <span className={`ml-2 px-2 py-1 rounded text-xs text-white ${getOpenAIPriorityColor(selectedBar.openai_priority)}`}>
+                              {selectedBar.openai_priority.toUpperCase()}
+                            </span>
+                            {selectedBar.openai_confidence && (
+                              <span className="ml-2 text-xs text-purple-600">
+                                ({selectedBar.openai_confidence}% confidence)
+                              </span>
+                            )}
+                            {selectedBar.openai_opportunity_score && (
+                              <span className="ml-2 text-xs text-purple-600">
+                                • Opportunity: {selectedBar.openai_opportunity_score}%
+                              </span>
+                            )}
+                          </div>
+                          
+                          {selectedBar.openai_reasoning && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Reasoning:</label>
+                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_reasoning}</p>
+                            </div>
+                          )}
+                          
+                          {selectedBar.openai_key_factors && selectedBar.openai_key_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Key Factors:</label>
+                              <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
+                                {selectedBar.openai_key_factors.map((factor: string, index: number) => (
+                                  <li key={index}>{factor}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                          
+                          {selectedBar.openai_sales_notes && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Sales Strategy:</label>
+                              <p className="text-xs text-purple-600 mt-1">{selectedBar.openai_sales_notes}</p>
+                            </div>
+                          )}
+
+                          {selectedBar.openai_risk_factors && selectedBar.openai_risk_factors.length > 0 && (
+                            <div>
+                              <label className="text-xs font-medium text-purple-700">Risk Factors:</label>
+                              <ul className="text-xs text-purple-600 mt-1 list-disc list-inside">
+                                {selectedBar.openai_risk_factors.map((risk: string, index: number) => (
+                                  <li key={index}>{risk}</li>
+                                ))}
+                              </ul>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* AI Comparison Summary */}
+                    {selectedBar.ai_priority && selectedBar.openai_priority && (
+                      <div className="bg-gray-50 p-3 rounded-lg border border-gray-200">
+                        <h4 className="text-sm font-semibold text-gray-800 mb-2">⚖️ AI Comparison</h4>
+                        <div className="text-xs text-gray-600">
+                          <p>
+                            <strong>Gemini:</strong> {selectedBar.ai_priority.toUpperCase()} 
+                            {selectedBar.ai_confidence && ` (${selectedBar.ai_confidence}%)`}
+                          </p>
+                          <p>
+                            <strong>OpenAI:</strong> {selectedBar.openai_priority.toUpperCase()} 
+                            {selectedBar.openai_confidence && ` (${selectedBar.openai_confidence}%)`}
+                          </p>
+                          {selectedBar.ai_priority === selectedBar.openai_priority ? (
+                            <p className="text-green-600 font-medium">✅ Both AIs agree on priority</p>
+                          ) : (
+                            <p className="text-orange-600 font-medium">⚠️ AIs have different recommendations</p>
+                          )}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                )}
+                
+                <div>
+                  <label className="text-sm font-medium text-gray-700">Notes:</label>
+                  <p className="text-sm text-gray-600">{selectedBar.notes}</p>
+                </div>
+              </div>
+            </div>
+          ) : (
+            <div className="p-4 text-center text-gray-500">
+              <p>Click on a bar marker to see details</p>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  )
+}
+
+export default App
