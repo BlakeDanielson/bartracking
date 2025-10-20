@@ -24,7 +24,7 @@
 
 ## Next Steps
 1. ✅ Deploy to GitHub repository
-2. Test the app functionality
+2. Test the app functionality (desktop and mobile; verify responsive layout)
 3. Add form to add/edit bars (if needed)
 4. Consider additional features based on usage
 5. Set up GitHub Pages or Vercel deployment (if desired)

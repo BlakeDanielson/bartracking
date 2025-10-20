@@ -21,6 +21,6 @@
 - **Database**: SQLite file (included with backend)
 
 ## Development Tools
-- **Package Manager**: npm
+- **Package Manager**: pnpm
 - **TypeScript**: For type safety
 - **ESLint + Prettier**: Code quality
