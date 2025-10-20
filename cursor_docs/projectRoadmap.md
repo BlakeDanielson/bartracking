@@ -18,13 +18,14 @@
 - [ ] Map displays all identified sports bars in Denver
 - [ ] Users can add/edit bar information
 - [ ] Users can set and filter by priority levels
-- [ ] App is mobile-friendly for field use
+- [x] App is mobile-friendly for field use
 - [ ] Data can be exported for sales planning
 
 ## Completed Tasks
 - Project initialization and documentation setup
 - MVP development with interactive map and priority filtering
 - GitHub repository setup and deployment
+- Mobile optimization pass (responsive layout; map/sidebar improvements)
 
 ## Future Scalability Considerations
 - Integration with Google Places API for automatic bar discovery
